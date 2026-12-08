@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rotorfolio — Privacy Policy</title>
-<meta name="description" content="Rotorfolio collects nothing. Everything you enter stays on your device.">
+<meta name="description" content="Rotorfolio collects nothing. Your collection lives on your device and in your own iCloud, never on a server of ours.">
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -19,20 +19,27 @@
 </header>
 
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated: 18 September 2026</p>
+<p class="updated">Last updated: 7 December 2026</p>
 <p class="lede">Rotorfolio is an app for keeping a private record of a watch collection. It was built so that this policy could be short.</p>
 
 <h2>The short version</h2>
 <section class="card">
-<p>Rotorfolio collects nothing. There is no account, no analytics, no advertising, no tracking, and no server holding a copy of anything you enter. Everything you put into the app stays on your device.</p>
+<p>Rotorfolio collects nothing. There is no account, no analytics, no advertising, no tracking, and no server of ours holding a copy of anything you enter. Your collection lives on your device and, unless you switch sync off, in your own private iCloud, where only you can read it.</p>
 </section>
 
 <h2>What the app stores, and where</h2>
 <section class="card">
 <p>Everything you enter — watches, references, notes, prices, currencies, serial numbers, boutiques, salespeople, dates, accuracy readings and the photographs you take or choose — is written to the app’s own private storage on your device.</p>
-<p>None of it is transmitted anywhere. It is included in your device’s iCloud or computer backup if you have backups switched on, in which case it is covered by Apple’s terms and not by anything the developer controls.</p>
-<p>You can export all of it at any time as a JSON file to a location you choose in the Files app. That export is yours; the app does not upload it.</p>
+<p>It is also included in your device’s iCloud or computer backup if you have backups switched on, in which case it is covered by Apple’s terms and not by anything the developer controls.</p>
+<p>You can export all of it at any time from Settings, as a JSON backup or a CSV spreadsheet, to a location you choose in the Files app. That export is yours; the app does not upload it. Importing a CSV reads the file you pick on the device and shows what it will add before adding anything.</p>
 <p>The widgets show a small summary — watch names, references and how long you have been waiting, never prices or serial numbers. That summary is stored in the app’s own shared container on your iPhone. It does not pass through any server.</p>
+</section>
+
+<h2>iCloud sync</h2>
+<section class="card">
+<p>So that a lost or replaced phone does not take the collection with it, Rotorfolio keeps a copy in your own iCloud account, in the app’s private iCloud database. It is on by default when the device is signed in to iCloud, and you can switch it off in Settings → Sync and backup; it stops at the next launch, and what is already on the phone stays there.</p>
+<p>The private database belongs to your Apple Account. Apple stores it under its own terms; the developer has no access to it, cannot read it, and receives nothing from it. Synced records include everything listed above, photographs included, so the collection appears on your other devices signed in to the same account. It is never shared with anyone else.</p>
+<p>If the device is not signed in to iCloud, or sync is off, nothing leaves the device.</p>
 </section>
 
 <h2>Permissions the app asks for</h2>
@@ -41,6 +48,7 @@
 <p>Only when you choose to photograph a watch, or to read a reference number off a warranty card or caseback. Photographs are saved into the app’s own storage. Reading a reference happens entirely on the device; the image is not kept and not sent anywhere.</p>
 <h3>Photo library</h3>
 <p>When you choose a picture for a watch, the system photo picker runs outside the app and hands over only the image you selected. The app cannot see the rest of your library.</p>
+<p>If you choose Save Image when sharing a card, iOS asks for permission to add photos. That permission lets the app add the one image to your library; it cannot read or change anything already there.</p>
 <h3>Notifications</h3>
 <p>Only if you set a check-in reminder for a watch you are waiting on. Reminders are scheduled locally on the device. Nothing is sent through any server, including Apple’s push service.</p>
 <h3>Face ID or Touch ID</h3>
@@ -50,7 +58,7 @@
 
 <h2>Network requests</h2>
 <section class="card">
-<p>Nothing you enter is ever sent anywhere. The app does make a few requests for public data, each of them either started by you or a plain download of a public file. None carries an identifier, an account, or any device information beyond what any HTTPS request necessarily carries, and the developer receives no record of any of them.</p>
+<p>Apart from iCloud sync, described above, nothing you enter is sent anywhere. The app does make a few requests for public data, each of them either started by you or a plain download of a public file. None carries an identifier, an account, or any device information beyond what any HTTPS request necessarily carries, and the developer receives no record of any of them.</p>
 <h3>Catalogue update</h3>
 <p>Once a day, if the device is online, the app downloads the current reference catalogue — a public file on this website — so that references added since your version shipped can be found. The request asks for the file and nothing else.</p>
 <h3>Reference lookup</h3>
@@ -61,7 +69,13 @@
 <p>When you use Set to time, the app asks a public time server (Apple’s, or the NTP pool) for the current time. The request contains no data.</p>
 <h3>Watch press</h3>
 <p>The News tab reads the public feeds of a handful of watch publications and lists their headlines. When the tab is refreshed, the app requests one file from each of these publishers, as a news reader would: <a href="https://www.hodinkee.com">Hodinkee</a>, <a href="https://www.fratellowatches.com">Fratello</a>, <a href="https://monochrome-watches.com">Monochrome</a>, <a href="https://watchesbysjx.com">SJX</a>, <a href="https://timeandtidewatches.com">Time+Tide</a>, <a href="https://revolutionwatch.com">Revolution</a>, <a href="https://wornandwound.com">Worn &amp; Wound</a> and <a href="https://www.ablogtowatch.com">aBlogtoWatch</a>. Each request asks for the feed and carries nothing about you or your collection; each publisher’s handling of it is governed by their own policy. The list of publishers is a public file on this website, downloaded once a day like the catalogue, so a publisher can be added or removed without an update to the app. You can switch any publisher off in the tab. Which headlines are about your own watches is worked out on your device by comparing them with your references; that comparison never leaves the phone. Opening an article shows the publisher’s page in Safari inside the app, exactly as Safari would.</p>
+<p>On an iPhone with Apple Intelligence switched on, the app uses Apple’s on-device language model to sort the week’s headlines for you. That model runs on the phone; the headlines and your list of brands are not sent anywhere for it.</p>
 <p>Every other part of the app works with the device offline.</p>
+</section>
+
+<h2>When you share</h2>
+<section class="card">
+<p>A share card, for one watch or for the whole collection, is an image made on the device. It goes only where you send it through the iOS share sheet, and it never shows what you paid or a serial number.</p>
 </section>
 
 <h2>What the developer receives</h2>
@@ -79,7 +93,7 @@
 <h2>Your rights</h2>
 <section class="card">
 <p>Under the Swiss Federal Act on Data Protection and the GDPR you have rights of access, correction, deletion and portability over personal data a controller holds about you. The developer holds none, so there is nothing to request.</p>
-<p>The data on your device is under your control: edit or delete any of it in the app, export it from the collection menu, and remove all of it by deleting the app.</p>
+<p>The data on your device is under your control: edit or delete any of it in the app, export it from Settings, and remove it from the device by deleting the app. To remove the iCloud copy too, delete the app’s data in iCloud settings on your iPhone (Settings → your name → iCloud → Manage Storage → Rotorfolio).</p>
 </section>
 
 <h2>Changes</h2>
