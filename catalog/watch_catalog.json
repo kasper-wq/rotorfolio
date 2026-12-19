@@ -309272,5 +309272,3392 @@
   "sourceName": "Richard Mille",
   "sourceURL": "https://www.richardmille.com/historical-models/rm-71-02-automatic-tourbillon-talisman",
   "lastVerifiedAt": "2026-12-16"
+ },
+ {
+  "id": "cartier-wgba0092",
+  "brand": "Cartier",
+  "reference": "WGBA0092",
+  "collection": "Baignoire",
+  "caseMaterial": "Yellow gold",
+  "waterResistanceMeters": 30,
+  "caseThicknessMM": 7.32,
+  "complications": [
+   "Hours",
+   "Minutes"
+  ],
+  "movementType": "Quartz",
+  "images": [
+   {
+    "url": "https://www.cartier.com/dw/image/v2/BGTJ_PRD/on/demandware.static/-/Sites-cartier-master/default/dwca6451c7/images/large/1223b3be4b9359e0ac0d816f9296d24a.png?sw=1400&sh=1400&sm=fit&sfrm=png",
+    "sourceURL": "https://www.cartier.com/en-us/watches/collections/baignoire/baignoire-watch-CRWGBA0092.html",
+    "sourceName": "Cartier",
+    "type": "front"
+   },
+   {
+    "url": "https://www.cartier.com/dw/image/v2/BGTJ_PRD/on/demandware.static/-/Sites-cartier-master/default/dwca4dd2d3/images/large/16a59aa0ac5351f8a7a429574835e205.png?sw=1400&sh=1400&sm=fit&sfrm=png",
+    "sourceURL": "https://www.cartier.com/en-us/watches/collections/baignoire/baignoire-watch-CRWGBA0092.html",
+    "sourceName": "Cartier",
+    "type": "angle"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Cartier",
+  "sourceURL": "https://www.cartier.com/en-us/watches/collections/baignoire/baignoire-watch-CRWGBA0092.html",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "cartier-wjba0079",
+  "brand": "Cartier",
+  "reference": "WJBA0079",
+  "collection": "Baignoire",
+  "caseMaterial": "Rose gold",
+  "waterResistanceMeters": 30,
+  "caseThicknessMM": 7.32,
+  "complications": [
+   "Hours",
+   "Minutes"
+  ],
+  "movementType": "Quartz",
+  "images": [
+   {
+    "url": "https://www.cartier.com/dw/image/v2/BGTJ_PRD/on/demandware.static/-/Sites-cartier-master/default/dw492b66e6/images/large/a0757f423383543e9da2a1bf723066b6.png?sw=1400&sh=1400&sm=fit&sfrm=png",
+    "sourceURL": "https://www.cartier.com/en-us/watches/collections/baignoire/baignoire-watch-CRWJBA0079.html",
+    "sourceName": "Cartier",
+    "type": "front"
+   },
+   {
+    "url": "https://www.cartier.com/dw/image/v2/BGTJ_PRD/on/demandware.static/-/Sites-cartier-master/default/dweb01c690/images/large/02f0f1b09d7952578c17c866eebf7b85.png?sw=1400&sh=1400&sm=fit&sfrm=png",
+    "sourceURL": "https://www.cartier.com/en-us/watches/collections/baignoire/baignoire-watch-CRWJBA0079.html",
+    "sourceName": "Cartier",
+    "type": "angle"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Cartier",
+  "sourceURL": "https://www.cartier.com/en-us/watches/collections/baignoire/baignoire-watch-CRWJBA0079.html",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "cartier-wjpn0090",
+  "brand": "Cartier",
+  "reference": "WJPN0090",
+  "collection": "Panthère de Cartier",
+  "caseMaterial": "Yellow gold",
+  "waterResistanceMeters": 30,
+  "caseThicknessMM": 6.83,
+  "complications": [
+   "Hours",
+   "Minutes"
+  ],
+  "movementType": "Quartz",
+  "images": [
+   {
+    "url": "https://www.cartier.com/dw/image/v2/BGTJ_PRD/on/demandware.static/-/Sites-cartier-master/default/dw1deb8349/images/large/15904f9332d25ba68003d4893f62cbf2.png?sw=1400&sh=1400&sm=fit&sfrm=png",
+    "sourceURL": "https://www.cartier.com/en-us/watches/collections/panthere-de-cartier/panthere-de-cartier-watch-CRWJPN0090.html",
+    "sourceName": "Cartier",
+    "type": "front"
+   },
+   {
+    "url": "https://www.cartier.com/dw/image/v2/BGTJ_PRD/on/demandware.static/-/Sites-cartier-master/default/dw0023a6a7/images/large/2f6ed11c8749577fb78a6bef7738133f.png?sw=1400&sh=1400&sm=fit&sfrm=png",
+    "sourceURL": "https://www.cartier.com/en-us/watches/collections/panthere-de-cartier/panthere-de-cartier-watch-CRWJPN0090.html",
+    "sourceName": "Cartier",
+    "type": "angle"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Cartier",
+  "sourceURL": "https://www.cartier.com/en-us/watches/collections/panthere-de-cartier/panthere-de-cartier-watch-CRWJPN0090.html",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "cartier-hpi01786",
+  "brand": "Cartier",
+  "reference": "HPI01786",
+  "collection": "Panthère Jewelry Watches",
+  "caseMaterial": "White gold",
+  "waterResistanceMeters": 30,
+  "caseThicknessMM": 12.66,
+  "complications": [
+   "Minutes",
+   "Hours"
+  ],
+  "movementType": "Quartz",
+  "images": [
+   {
+    "url": "https://www.cartier.com/dw/image/v2/BGTJ_PRD/on/demandware.static/-/Sites-cartier-master/default/dwd004260b/images/large/684cbc487c1955a9b5111391766515b0.png?sw=1400&sh=1400&sm=fit&sfrm=png",
+    "sourceURL": "https://www.cartier.com/en-us/watches/collections/panthere-jewellery-watches/panthere-jewelry-watch-CRHPI01786.html",
+    "sourceName": "Cartier",
+    "type": "front"
+   },
+   {
+    "url": "https://www.cartier.com/dw/image/v2/BGTJ_PRD/on/demandware.static/-/Sites-cartier-master/default/dwba9aa122/images/large/ba25add39bf553509ac3e57cbff025e9.png?sw=1400&sh=1400&sm=fit&sfrm=png",
+    "sourceURL": "https://www.cartier.com/en-us/watches/collections/panthere-jewellery-watches/panthere-jewelry-watch-CRHPI01786.html",
+    "sourceName": "Cartier",
+    "type": "angle"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Cartier",
+  "sourceURL": "https://www.cartier.com/en-us/watches/collections/panthere-jewellery-watches/panthere-jewelry-watch-CRHPI01786.html",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "cartier-hpi01847",
+  "brand": "Cartier",
+  "reference": "HPI01847",
+  "collection": "Tank",
+  "model": "Tank Américaine",
+  "caseMaterial": "White gold",
+  "waterResistanceMeters": 30,
+  "caseThicknessMM": 6.76,
+  "complications": [
+   "Hours",
+   "Minutes"
+  ],
+  "movementType": "Quartz",
+  "images": [
+   {
+    "url": "https://www.cartier.com/dw/image/v2/BGTJ_PRD/on/demandware.static/-/Sites-cartier-master/default/dw962fd8dc/images/large/a096b9f3cca853afb1de9bcdee1d3524.png?sw=1400&sh=1400&sm=fit&sfrm=png",
+    "sourceURL": "https://www.cartier.com/en-us/watches/collections/tank/tank-americaine-watch-CRHPI01847.html",
+    "sourceName": "Cartier",
+    "type": "front"
+   },
+   {
+    "url": "https://www.cartier.com/dw/image/v2/BGTJ_PRD/on/demandware.static/-/Sites-cartier-master/default/dw0816e8a1/images/large/9154c2fbf3e45370aa0f72e76c7f7926.png?sw=1400&sh=1400&sm=fit&sfrm=png",
+    "sourceURL": "https://www.cartier.com/en-us/watches/collections/tank/tank-americaine-watch-CRHPI01847.html",
+    "sourceName": "Cartier",
+    "type": "angle"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Cartier",
+  "sourceURL": "https://www.cartier.com/en-us/watches/collections/tank/tank-americaine-watch-CRHPI01847.html",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "cartier-wjta0058",
+  "brand": "Cartier",
+  "reference": "WJTA0058",
+  "collection": "Tank",
+  "model": "Tank Américaine",
+  "caseMaterial": "Rose gold",
+  "waterResistanceMeters": 30,
+  "caseThicknessMM": 6.52,
+  "complications": [
+   "Minutes",
+   "Hours"
+  ],
+  "movementType": "Quartz",
+  "crystal": "Sapphire",
+  "bracelet": "Shiny red alligator-skin strap",
+  "images": [
+   {
+    "url": "https://www.cartier.com/dw/image/v2/BGTJ_PRD/on/demandware.static/-/Sites-cartier-master/default/dwfe2661ff/images/large/89ca9cc53aae53ffac01550c6384ef3c.png?sw=1400&sh=1400&sm=fit&sfrm=png",
+    "sourceURL": "https://www.cartier.com/en-us/watches/collections/tank/tank-americaine-watch-CRWJTA0058.html",
+    "sourceName": "Cartier",
+    "type": "front"
+   },
+   {
+    "url": "https://www.cartier.com/dw/image/v2/BGTJ_PRD/on/demandware.static/-/Sites-cartier-master/default/dwd53862c4/images/large/ca27917f9f715534896a9df39d59125e.png?sw=1400&sh=1400&sm=fit&sfrm=png",
+    "sourceURL": "https://www.cartier.com/en-us/watches/collections/tank/tank-americaine-watch-CRWJTA0058.html",
+    "sourceName": "Cartier",
+    "type": "angle"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Cartier",
+  "sourceURL": "https://www.cartier.com/en-us/watches/collections/tank/tank-americaine-watch-CRWJTA0058.html",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "seiko-hda001",
+  "brand": "Seiko",
+  "reference": "HDA001",
+  "collection": "5 Sports",
+  "model": "SNXS series",
+  "calibre": "2R06",
+  "movementType": "Automatic with manual winding",
+  "powerReserveHours": 40,
+  "caseMaterial": "Stainless steel",
+  "crystal": "Curved Hardlex",
+  "waterResistanceMeters": 100,
+  "caseDiameterMM": 32.0,
+  "caseThicknessMM": 11.4,
+  "images": [
+   {
+    "url": "https://www.seikowatches.com/uk-en/-/media/Images/Product--Image/All/Seiko/2026/10/28/21/09/HDA001K1/HDA001K1.png",
+    "sourceURL": "https://www.seikowatches.com/uk-en/products/5sports/hda001",
+    "sourceName": "Seiko",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Seiko",
+  "sourceURL": "https://www.seikowatches.com/uk-en/products/5sports/hda001",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "seiko-hdb014",
+  "brand": "Seiko",
+  "reference": "HDB014",
+  "collection": "5 Sports",
+  "model": "SNXS series",
+  "calibre": "4R36",
+  "movementType": "Automatic with manual winding",
+  "powerReserveHours": 41,
+  "caseMaterial": "Stainless steel",
+  "crystal": "Curved Hardlex",
+  "waterResistanceMeters": 100,
+  "caseDiameterMM": 37.4,
+  "caseThicknessMM": 12.5,
+  "images": [
+   {
+    "url": "https://www.seikowatches.com/uk-en/-/media/Images/Product--Image/All/Seiko/2026/10/28/21/09/HDB014K1/HDB014K1.png",
+    "sourceURL": "https://www.seikowatches.com/uk-en/products/5sports/hdb014",
+    "sourceName": "Seiko",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Seiko",
+  "sourceURL": "https://www.seikowatches.com/uk-en/products/5sports/hdb014",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "seiko-hfk001",
+  "brand": "Seiko",
+  "reference": "HFK001",
+  "collection": "Discover More",
+  "calibre": "8T63",
+  "movementType": "Quartz",
+  "caseMaterial": "Stainless steel",
+  "crystal": "Box-shaped Hardlex",
+  "waterResistanceMeters": 50,
+  "caseDiameterMM": 38.7,
+  "caseThicknessMM": 12.6,
+  "images": [
+   {
+    "url": "https://www.seikowatches.com/uk-en/-/media/Images/Product--Image/All/Seiko/2026/10/28/21/09/HFK001P1/HFK001P1.png",
+    "sourceURL": "https://www.seikowatches.com/uk-en/products/discovermore/hfk001",
+    "sourceName": "Seiko",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Seiko",
+  "sourceURL": "https://www.seikowatches.com/uk-en/products/discovermore/hfk001",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "seiko-hfk002",
+  "brand": "Seiko",
+  "reference": "HFK002",
+  "collection": "Discover More",
+  "calibre": "8T63",
+  "movementType": "Quartz",
+  "caseMaterial": "Stainless steel",
+  "crystal": "Box-shaped Hardlex",
+  "waterResistanceMeters": 50,
+  "caseDiameterMM": 38.7,
+  "caseThicknessMM": 12.6,
+  "images": [
+   {
+    "url": "https://www.seikowatches.com/uk-en/-/media/Images/Product--Image/All/Seiko/2026/10/28/21/09/HFK002P1/HFK002P1.png",
+    "sourceURL": "https://www.seikowatches.com/uk-en/products/discovermore/hfk002",
+    "sourceName": "Seiko",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Seiko",
+  "sourceURL": "https://www.seikowatches.com/uk-en/products/discovermore/hfk002",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "seiko-hfl002",
+  "brand": "Seiko",
+  "reference": "HFL002",
+  "collection": "Discover More",
+  "calibre": "A824",
+  "movementType": "Quartz",
+  "caseMaterial": "Stainless steel",
+  "crystal": "Hardlex",
+  "waterResistanceMeters": 100,
+  "caseDiameterMM": 37.0,
+  "caseThicknessMM": 10.6,
+  "images": [
+   {
+    "url": "https://www.seikowatches.com/uk-en/-/media/Images/Product--Image/All/Seiko/2026/07/01/21/07/HFL002P1/HFL002P1.png",
+    "sourceURL": "https://www.seikowatches.com/uk-en/products/discovermore/hfl002",
+    "sourceName": "Seiko",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Seiko",
+  "sourceURL": "https://www.seikowatches.com/uk-en/products/discovermore/hfl002",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "seiko-hfl003",
+  "brand": "Seiko",
+  "reference": "HFL003",
+  "collection": "Discover More",
+  "calibre": "A824",
+  "movementType": "Quartz",
+  "caseMaterial": "Stainless steel",
+  "crystal": "Hardlex",
+  "waterResistanceMeters": 100,
+  "caseDiameterMM": 37.0,
+  "caseThicknessMM": 10.6,
+  "images": [
+   {
+    "url": "https://www.seikowatches.com/uk-en/-/media/Images/Product--Image/All/Seiko/2026/07/01/21/07/HFL003P1/HFL003P1.png",
+    "sourceURL": "https://www.seikowatches.com/uk-en/products/discovermore/hfl003",
+    "sourceName": "Seiko",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Seiko",
+  "sourceURL": "https://www.seikowatches.com/uk-en/products/discovermore/hfl003",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "seiko-hgg001",
+  "brand": "Seiko",
+  "reference": "HGG001",
+  "collection": "Discover More",
+  "calibre": "4N30",
+  "movementType": "Quartz",
+  "caseMaterial": "Stainless steel",
+  "crystal": "Hardlex",
+  "waterResistanceMeters": 50,
+  "caseDiameterMM": 22.2,
+  "caseThicknessMM": 7.2,
+  "images": [
+   {
+    "url": "https://www.seikowatches.com/uk-en/-/media/Images/Product--Image/All/Seiko/2026/06/23/21/13/HGG001P1/HGG001P1.png",
+    "sourceURL": "https://www.seikowatches.com/uk-en/products/discovermore/hgg001",
+    "sourceName": "Seiko",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Seiko",
+  "sourceURL": "https://www.seikowatches.com/uk-en/products/discovermore/hgg001",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "seiko-hgg002",
+  "brand": "Seiko",
+  "reference": "HGG002",
+  "collection": "Discover More",
+  "calibre": "4N30",
+  "movementType": "Quartz",
+  "caseMaterial": "Stainless steel",
+  "crystal": "Hardlex",
+  "waterResistanceMeters": 50,
+  "caseDiameterMM": 22.2,
+  "caseThicknessMM": 7.2,
+  "images": [
+   {
+    "url": "https://www.seikowatches.com/uk-en/-/media/Images/Product--Image/All/Seiko/2026/06/23/21/13/HGG002P1/HGG002P1.png",
+    "sourceURL": "https://www.seikowatches.com/uk-en/products/discovermore/hgg002",
+    "sourceName": "Seiko",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Seiko",
+  "sourceURL": "https://www.seikowatches.com/uk-en/products/discovermore/hgg002",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "seiko-hgh004",
+  "brand": "Seiko",
+  "reference": "HGH004",
+  "collection": "Discover More",
+  "calibre": "6N01",
+  "movementType": "Quartz",
+  "caseMaterial": "Stainless steel",
+  "crystal": "Sapphire crystal",
+  "waterResistanceMeters": 50,
+  "caseDiameterMM": 29.6,
+  "caseThicknessMM": 6.2,
+  "images": [
+   {
+    "url": "https://www.seikowatches.com/uk-en/-/media/Images/Product--Image/All/Seiko/2026/06/23/21/13/HGH004P1/HGH004P1.png",
+    "sourceURL": "https://www.seikowatches.com/uk-en/products/discovermore/hgh004",
+    "sourceName": "Seiko",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Seiko",
+  "sourceURL": "https://www.seikowatches.com/uk-en/products/discovermore/hgh004",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "seiko-hgh005",
+  "brand": "Seiko",
+  "reference": "HGH005",
+  "collection": "Discover More",
+  "calibre": "6N01",
+  "movementType": "Quartz",
+  "caseMaterial": "Stainless steel",
+  "crystal": "Sapphire crystal",
+  "waterResistanceMeters": 50,
+  "caseDiameterMM": 29.0,
+  "caseThicknessMM": 6.2,
+  "images": [
+   {
+    "url": "https://www.seikowatches.com/uk-en/-/media/Images/Product--Image/All/Seiko/2026/06/23/21/13/HGH005P1/HGH005P1.png",
+    "sourceURL": "https://www.seikowatches.com/uk-en/products/discovermore/hgh005",
+    "sourceName": "Seiko",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Seiko",
+  "sourceURL": "https://www.seikowatches.com/uk-en/products/discovermore/hgh005",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "seiko-hgh006",
+  "brand": "Seiko",
+  "reference": "HGH006",
+  "collection": "Discover More",
+  "calibre": "6N01",
+  "movementType": "Quartz",
+  "caseMaterial": "Stainless steel",
+  "crystal": "Sapphire crystal",
+  "waterResistanceMeters": 50,
+  "caseDiameterMM": 29.0,
+  "caseThicknessMM": 6.2,
+  "images": [
+   {
+    "url": "https://www.seikowatches.com/uk-en/-/media/Images/Product--Image/All/Seiko/2026/06/23/21/14/HGH006P1/HGH006P1.png",
+    "sourceURL": "https://www.seikowatches.com/uk-en/products/discovermore/hgh006",
+    "sourceName": "Seiko",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Seiko",
+  "sourceURL": "https://www.seikowatches.com/uk-en/products/discovermore/hgh006",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "seiko-hgh007",
+  "brand": "Seiko",
+  "reference": "HGH007",
+  "collection": "Discover More",
+  "calibre": "6N01",
+  "movementType": "Quartz",
+  "caseMaterial": "Stainless steel",
+  "crystal": "Sapphire crystal",
+  "waterResistanceMeters": 50,
+  "caseDiameterMM": 29.0,
+  "caseThicknessMM": 6.2,
+  "images": [
+   {
+    "url": "https://www.seikowatches.com/uk-en/-/media/Images/Product--Image/All/Seiko/2026/06/24/21/07/HGH007P1/HGH007P1.png",
+    "sourceURL": "https://www.seikowatches.com/uk-en/products/discovermore/hgh007",
+    "sourceName": "Seiko",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Seiko",
+  "sourceURL": "https://www.seikowatches.com/uk-en/products/discovermore/hgh007",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "seiko-hgh008",
+  "brand": "Seiko",
+  "reference": "HGH008",
+  "collection": "Discover More",
+  "calibre": "6N01",
+  "movementType": "Quartz",
+  "caseMaterial": "Stainless steel",
+  "crystal": "Sapphire crystal",
+  "waterResistanceMeters": 50,
+  "caseDiameterMM": 29.0,
+  "caseThicknessMM": 6.2,
+  "images": [
+   {
+    "url": "https://www.seikowatches.com/uk-en/-/media/Images/Product--Image/All/Seiko/2026/06/24/21/07/HGH008P1/HGH008P1.png",
+    "sourceURL": "https://www.seikowatches.com/uk-en/products/discovermore/hgh008",
+    "sourceName": "Seiko",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Seiko",
+  "sourceURL": "https://www.seikowatches.com/uk-en/products/discovermore/hgh008",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "seiko-hcb012j1",
+  "brand": "Seiko",
+  "reference": "HCB012J1",
+  "collection": "Presage",
+  "model": "Japanese Garden",
+  "calibre": "4R35",
+  "movementType": "Automatic with manual winding",
+  "powerReserveHours": 41,
+  "caseMaterial": "Stainless steel",
+  "crystal": "Dual-curved sapphire crystal",
+  "caseDiameterMM": 41.7,
+  "caseThicknessMM": 11.7,
+  "images": [
+   {
+    "url": "https://www.seikowatches.com/uk-en/-/media/Images/Product--Image/All/Seiko/2026/10/28/21/09/HCB012J1/HCB012J1.png",
+    "sourceURL": "https://www.seikowatches.com/uk-en/products/presage/hcb012j1",
+    "sourceName": "Seiko",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Seiko",
+  "sourceURL": "https://www.seikowatches.com/uk-en/products/presage/hcb012j1",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "seiko-hcb013j1",
+  "brand": "Seiko",
+  "reference": "HCB013J1",
+  "collection": "Presage",
+  "model": "Japanese Garden",
+  "calibre": "4R35",
+  "movementType": "Automatic with manual winding",
+  "powerReserveHours": 41,
+  "caseMaterial": "Stainless steel",
+  "crystal": "Dual-curved sapphire crystal",
+  "caseDiameterMM": 41.7,
+  "caseThicknessMM": 11.7,
+  "images": [
+   {
+    "url": "https://www.seikowatches.com/uk-en/-/media/Images/Product--Image/All/Seiko/2026/10/28/21/09/HCB013J1/HCB013J1.png",
+    "sourceURL": "https://www.seikowatches.com/uk-en/products/presage/hcb013j1",
+    "sourceName": "Seiko",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Seiko",
+  "sourceURL": "https://www.seikowatches.com/uk-en/products/presage/hcb013j1",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "chopard-109433-1601",
+  "brand": "Chopard",
+  "reference": "109433-1601",
+  "model": "L'Heure du Diamant",
+  "collection": "L'Heure du Diamant",
+  "caseMaterial": "18K ethical white gold",
+  "dialColor": "White",
+  "bracelet": "Metal Bracelet",
+  "images": [
+   {
+    "url": "https://objects-prod.cdn.chopard.com/q_auto,f_auto,dpr_auto/e_trim/w_iw,h_ih,c_lpad,g_center/c_pad,ar_1:1,w_480,e_sharpen:60/ProductsAssets/Web/109433-1601_01.png",
+    "sourceURL": "https://www.chopard.com/en-us/watch/109433-1601.html",
+    "sourceName": "Chopard",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Chopard",
+  "sourceURL": "https://www.chopard.com/en-us/watch/109433-1601.html",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "chopard-10a175-1303",
+  "brand": "Chopard",
+  "reference": "10A175-1303",
+  "model": "L'Heure du Diamant",
+  "collection": "L'Heure du Diamant",
+  "caseMaterial": "18K ethical white gold",
+  "dialColor": "Blue",
+  "bracelet": "Metal Bracelet",
+  "images": [
+   {
+    "url": "https://objects-prod.cdn.chopard.com/q_auto,f_auto,dpr_auto/e_trim/w_iw,h_ih,c_lpad,g_center/c_pad,ar_1:1,w_480,e_sharpen:60/ProductsAssets/Web/10A175-1303_01.png",
+    "sourceURL": "https://www.chopard.com/en-us/watch/10A175-1303.html",
+    "sourceName": "Chopard",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Chopard",
+  "sourceURL": "https://www.chopard.com/en-us/watch/10A175-1303.html",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "chopard-10a175-5301",
+  "brand": "Chopard",
+  "reference": "10A175-5301",
+  "model": "L'Heure du Diamant",
+  "collection": "L'Heure du Diamant",
+  "caseMaterial": "18K ethical rose gold",
+  "bracelet": "Metal Bracelet",
+  "images": [
+   {
+    "url": "https://objects-prod.cdn.chopard.com/q_auto,f_auto,dpr_auto/e_trim/w_iw,h_ih,c_lpad,g_center/c_pad,ar_1:1,w_480,e_sharpen:60/ProductsAssets/Web/10A175-5301_01.png",
+    "sourceURL": "https://www.chopard.com/en-us/watch/10A175-5301.html",
+    "sourceName": "Chopard",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Chopard",
+  "sourceURL": "https://www.chopard.com/en-us/watch/10A175-5301.html",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "chopard-10a288-1106",
+  "brand": "Chopard",
+  "reference": "10A288-1106",
+  "model": "L'Heure du Diamant",
+  "collection": "L'Heure du Diamant",
+  "caseMaterial": "18K ethical white gold",
+  "bracelet": "Metal Bracelet",
+  "images": [
+   {
+    "url": "https://objects-prod.cdn.chopard.com/q_auto,f_auto,dpr_auto/e_trim/w_iw,h_ih,c_lpad,g_center/c_pad,ar_1:1,w_480,e_sharpen:60/ProductsAssets/Web/10A288-1106_01.png",
+    "sourceURL": "https://www.chopard.com/en-us/watch/10A288-1106.html",
+    "sourceName": "Chopard",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Chopard",
+  "sourceURL": "https://www.chopard.com/en-us/watch/10A288-1106.html",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "chopard-10a288-5107",
+  "brand": "Chopard",
+  "reference": "10A288-5107",
+  "model": "L'Heure du Diamant",
+  "collection": "L'Heure du Diamant",
+  "caseMaterial": "18K ethical rose gold",
+  "bracelet": "Metal Bracelet",
+  "images": [
+   {
+    "url": "https://objects-prod.cdn.chopard.com/q_auto,f_auto,dpr_auto/e_trim/w_iw,h_ih,c_lpad,g_center/c_pad,ar_1:1,w_480,e_sharpen:60/ProductsAssets/Web/10A288-5107_01.png",
+    "sourceURL": "https://www.chopard.com/en-us/watch/10A288-5107.html",
+    "sourceName": "Chopard",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Chopard",
+  "sourceURL": "https://www.chopard.com/en-us/watch/10A288-5107.html",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "chopard-139419-5601",
+  "brand": "Chopard",
+  "reference": "139419-5601",
+  "model": "L'Heure du Diamant",
+  "collection": "L'Heure du Diamant",
+  "caseMaterial": "18K ethical rose gold",
+  "images": [
+   {
+    "url": "https://objects-prod.cdn.chopard.com/q_auto,f_auto,dpr_auto/e_trim/w_iw,h_ih,c_lpad,g_center/c_pad,ar_1:1,w_480,e_sharpen:60/ProductsAssets/Web/139419-5601_01.png",
+    "sourceURL": "https://www.chopard.com/en-us/watch/139419-5601.html",
+    "sourceName": "Chopard",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Chopard",
+  "sourceURL": "https://www.chopard.com/en-us/watch/139419-5601.html",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "chopard-13a288-1106",
+  "brand": "Chopard",
+  "reference": "13A288-1106",
+  "model": "L'Heure du Diamant",
+  "collection": "L'Heure du Diamant",
+  "caseMaterial": "18K ethical white gold",
+  "images": [
+   {
+    "url": "https://objects-prod.cdn.chopard.com/q_auto,f_auto,dpr_auto/e_trim/w_iw,h_ih,c_lpad,g_center/c_pad,ar_1:1,w_480,e_sharpen:60/ProductsAssets/Web/13A288-1106_01.png",
+    "sourceURL": "https://www.chopard.com/en-us/watch/13A288-1106.html",
+    "sourceName": "Chopard",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Chopard",
+  "sourceURL": "https://www.chopard.com/en-us/watch/13A288-1106.html",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "chopard-298600-4001",
+  "brand": "Chopard",
+  "reference": "298600-4001",
+  "model": "Alpine Eagle 41",
+  "collection": "Alpine Eagle",
+  "caseMaterial": "18K yellow gold and stainless steel",
+  "caseDiameterMM": 41.0,
+  "caseThicknessMM": 9.7,
+  "dialColor": "Gray",
+  "waterResistanceMeters": 100,
+  "calibre": "01.01-C",
+  "bracelet": "Metal Bracelet",
+  "images": [
+   {
+    "url": "https://objects-prod.cdn.chopard.com/q_auto,f_auto,dpr_auto/e_trim/w_iw,h_ih,c_lpad,g_center/c_pad,ar_1:1,w_480,e_sharpen:60/ProductsAssets/Web/298600-4001_01.png",
+    "sourceURL": "https://www.chopard.com/en-us/watch/298600-4001.html",
+    "sourceName": "Chopard",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Chopard",
+  "sourceURL": "https://www.chopard.com/en-us/watch/298600-4001.html",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "chopard-298601-4001",
+  "brand": "Chopard",
+  "reference": "298601-4001",
+  "model": "Alpine Eagle 36",
+  "collection": "Alpine Eagle",
+  "caseMaterial": "18K yellow gold and stainless steel",
+  "caseDiameterMM": 36.0,
+  "caseThicknessMM": 8.4,
+  "dialColor": "Gray",
+  "waterResistanceMeters": 100,
+  "calibre": "09.01-C",
+  "bracelet": "Metal Bracelet",
+  "images": [
+   {
+    "url": "https://objects-prod.cdn.chopard.com/q_auto,f_auto,dpr_auto/e_trim/w_iw,h_ih,c_lpad,g_center/c_pad,ar_1:1,w_480,e_sharpen:60/ProductsAssets/Web/298601-4001_01.png",
+    "sourceURL": "https://www.chopard.com/en-us/watch/298601-4001.html",
+    "sourceName": "Chopard",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Chopard",
+  "sourceURL": "https://www.chopard.com/en-us/watch/298601-4001.html",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "chopard-298601-4002",
+  "brand": "Chopard",
+  "reference": "298601-4002",
+  "model": "Alpine Eagle 36",
+  "collection": "Alpine Eagle",
+  "caseMaterial": "18K yellow gold and stainless steel",
+  "caseDiameterMM": 36.0,
+  "caseThicknessMM": 8.4,
+  "dialColor": "Gray",
+  "waterResistanceMeters": 100,
+  "calibre": "09.01-C",
+  "bracelet": "Metal Bracelet",
+  "images": [
+   {
+    "url": "https://objects-prod.cdn.chopard.com/q_auto,f_auto,dpr_auto/e_trim/w_iw,h_ih,c_lpad,g_center/c_pad,ar_1:1,w_480,e_sharpen:60/ProductsAssets/Web/298601-4002_01.png",
+    "sourceURL": "https://www.chopard.com/en-us/watch/298601-4002.html",
+    "sourceName": "Chopard",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Chopard",
+  "sourceURL": "https://www.chopard.com/en-us/watch/298601-4002.html",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "chopard-298616-2001",
+  "brand": "Chopard",
+  "reference": "298616-2001",
+  "model": "Alpine Eagle 41 XP Flying Tourbillon",
+  "collection": "Alpine Eagle",
+  "caseMaterial": "18K ethical white gold and stainless steel",
+  "caseDiameterMM": 41.0,
+  "caseThicknessMM": 8.28,
+  "dialColor": "Blue",
+  "waterResistanceMeters": 100,
+  "calibre": "L.U.C 96.24-L",
+  "bracelet": "Metal Bracelet",
+  "images": [
+   {
+    "url": "https://objects-prod.cdn.chopard.com/q_auto,f_auto,dpr_auto/e_trim/w_iw,h_ih,c_lpad,g_center/c_pad,ar_1:1,w_480,e_sharpen:60/ProductsAssets/Web/298616-2001_01.png",
+    "sourceURL": "https://www.chopard.com/en-us/watch/298616-2001.html",
+    "sourceName": "Chopard",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Chopard",
+  "sourceURL": "https://www.chopard.com/en-us/watch/298616-2001.html",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "chopard-298617-4002",
+  "brand": "Chopard",
+  "reference": "298617-4002",
+  "model": "Alpine Eagle 33",
+  "collection": "Alpine Eagle",
+  "caseMaterial": "18K yellow gold and stainless steel",
+  "caseDiameterMM": 33.0,
+  "caseThicknessMM": 7.95,
+  "dialColor": "Gray",
+  "waterResistanceMeters": 50,
+  "calibre": "09.01-C",
+  "bracelet": "Metal Bracelet",
+  "images": [
+   {
+    "url": "https://objects-prod.cdn.chopard.com/q_auto,f_auto,dpr_auto/e_trim/w_iw,h_ih,c_lpad,g_center/c_pad,ar_1:1,w_480,e_sharpen:60/ProductsAssets/Web/298617-4002_01.png",
+    "sourceURL": "https://www.chopard.com/en-us/watch/298617-4002.html",
+    "sourceName": "Chopard",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Chopard",
+  "sourceURL": "https://www.chopard.com/en-us/watch/298617-4002.html",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "chopard-298617-4003",
+  "brand": "Chopard",
+  "reference": "298617-4003",
+  "model": "Alpine Eagle 33",
+  "collection": "Alpine Eagle",
+  "caseMaterial": "18K yellow gold and stainless steel",
+  "caseDiameterMM": 33.0,
+  "caseThicknessMM": 7.95,
+  "dialColor": "Gray",
+  "waterResistanceMeters": 50,
+  "calibre": "09.01-C",
+  "bracelet": "Metal Bracelet",
+  "images": [
+   {
+    "url": "https://objects-prod.cdn.chopard.com/q_auto,f_auto,dpr_auto/e_trim/w_iw,h_ih,c_lpad,g_center/c_pad,ar_1:1,w_480,e_sharpen:60/ProductsAssets/Web/298617-4003_01.png",
+    "sourceURL": "https://www.chopard.com/en-us/watch/298617-4003.html",
+    "sourceName": "Chopard",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Chopard",
+  "sourceURL": "https://www.chopard.com/en-us/watch/298617-4003.html",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "a-lange-sohne-363-025",
+  "brand": "A. Lange & Söhne",
+  "reference": "363.025",
+  "collection": "Odysseus",
+  "dialColor": "Rhodié",
+  "waterResistanceMeters": 120,
+  "calibre": "L155.1",
+  "movementType": "Self-winding movement",
+  "powerReserveHours": 50,
+  "complications": [
+   "Outsize date",
+   "Day-of-week display"
+  ],
+  "caseMaterial": "950 platinum",
+  "caseDiameterMM": 40.5,
+  "caseThicknessMM": 11.1,
+  "images": [
+   {
+    "url": "https://img.alange-soehne.com/product-slideshow-product-2/890b9dcee3c6f330098c095223dcd852d331a153.jpg",
+    "sourceURL": "https://www.alange-soehne.com/us-en/timepieces/odysseus/odysseus/odysseus-in-950-platinum-363-025",
+    "sourceName": "A. Lange & Söhne",
+    "type": "front"
+   },
+   {
+    "url": "https://img.alange-soehne.com/product-slideshow-product-2/5453030c156321955d31bff9897a12b6ff9eff11.jpg",
+    "sourceURL": "https://www.alange-soehne.com/us-en/timepieces/odysseus/odysseus/odysseus-in-950-platinum-363-025",
+    "sourceName": "A. Lange & Söhne",
+    "type": "caseback"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "A. Lange & Söhne",
+  "sourceURL": "https://www.alange-soehne.com/us-en/timepieces/odysseus/odysseus/odysseus-in-950-platinum-363-025",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "hublot-485-sxt-2710-nr-1204-denim",
+  "brand": "Hublot",
+  "reference": "485.SXT.2710.NR.1204.DENIM",
+  "collection": "Big Bang",
+  "model": "Big Bang One Click Steel Denim Diamonds",
+  "caseDiameterMM": 33.0,
+  "caseMaterial": "Stainless Steel, Hand-finished Engraving Fabric Effect",
+  "waterResistanceMeters": 100,
+  "crystal": "Sapphire with Anti-reflective Treatment",
+  "dialColor": "Blue",
+  "powerReserveHours": 40,
+  "bracelet": "Black Rubber and Genuine Blue Denim Strap",
+  "calibre": "HUB1120",
+  "movementType": "Automatic",
+  "images": [
+   {
+    "url": "https://www.hublot.com/sites/default/files/styles/boutique_hero_image_mobile/public/2026-11/Big-Bang-One-Click-Steel-Denim-Diamonds-33-mm-Soldier_2.png?itok=KmEeEEZG",
+    "sourceURL": "https://www.hublot.com/en-ch/watches/big-bang/big-bang-one-click-steel-denim-diamonds-33-mm",
+    "sourceName": "Hublot",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Hublot",
+  "sourceURL": "https://www.hublot.com/en-ch/watches/big-bang/big-bang-one-click-steel-denim-diamonds-33-mm",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "hublot-431-nxt-2710-nr-denim",
+  "brand": "Hublot",
+  "reference": "431.NXT.2710.NR.DENIM",
+  "collection": "Big Bang",
+  "model": "Big Bang Original Original Titanium Denim",
+  "caseDiameterMM": 43.0,
+  "caseMaterial": "Titanium, Hand-finished Engraving Fabric Effect",
+  "waterResistanceMeters": 100,
+  "crystal": "Sapphire with Anti-reflective Treatment",
+  "dialColor": "Blue",
+  "powerReserveHours": 72,
+  "bracelet": "Black Rubber and Genuine Blue Denim Strap",
+  "calibre": "HUB1280",
+  "movementType": "Automatic",
+  "images": [
+   {
+    "url": "https://www.hublot.com/sites/default/files/styles/boutique_hero_image_mobile/public/2026-11/Big-Bang-Original-Unico-Titanium-Denim-43-mm-Soldier_0.png?itok=WFDZYjng",
+    "sourceURL": "https://www.hublot.com/en-ch/watches/big-bang/big-bang-original-unico-titanium-denim-43-mm",
+    "sourceName": "Hublot",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Hublot",
+  "sourceURL": "https://www.hublot.com/en-ch/watches/big-bang/big-bang-original-unico-titanium-denim-43-mm",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "hublot-431-hxj-4290-vr",
+  "brand": "Hublot",
+  "reference": "431.HXJ.4290.VR",
+  "collection": "Big Bang",
+  "model": "Big Bang Original Winter Ceramic Sapphire",
+  "caseDiameterMM": 43.0,
+  "caseMaterial": "Polished White Ceramic",
+  "waterResistanceMeters": 100,
+  "crystal": "Sapphire with Anti-reflective Treatment",
+  "powerReserveHours": 72,
+  "bracelet": "Artic Blue Rubber and Silvered Calf",
+  "calibre": "HUB1280",
+  "movementType": "Automatic",
+  "images": [
+   {
+    "url": "https://www.hublot.com/sites/default/files/styles/boutique_hero_image_mobile/public/2026-12/Big-Bang-Original-Winter-Ceramic-Sapphire-43-mm-Soldier.png?itok=xofV9HM6",
+    "sourceURL": "https://www.hublot.com/en-ch/watches/big-bang/big-bang-original-winter-ceramic-sapphire-43-mm",
+    "sourceName": "Hublot",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Hublot",
+  "sourceURL": "https://www.hublot.com/en-ch/watches/big-bang/big-bang-original-winter-ceramic-sapphire-43-mm",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "hublot-485-hxj-4290-vr",
+  "brand": "Hublot",
+  "reference": "485.HXJ.4290.VR",
+  "collection": "Big Bang",
+  "model": "Big Bang Winter Ceramic Sapphire",
+  "caseDiameterMM": 33.0,
+  "caseMaterial": "Polished White Ceramic",
+  "waterResistanceMeters": 100,
+  "crystal": "Sapphire with Anti-reflective Treatment",
+  "dialColor": "Blue",
+  "powerReserveHours": 40,
+  "bracelet": "Artic Blue Rubber and Silvered Calf",
+  "calibre": "HUB1120",
+  "movementType": "Automatic",
+  "images": [
+   {
+    "url": "https://www.hublot.com/sites/default/files/styles/boutique_hero_image_mobile/public/2026-12/Big-Bang-Original-Winter-Ceramic-Sapphire-33-mm-Soldier.png?itok=uu7wH5i7",
+    "sourceURL": "https://www.hublot.com/en-ch/watches/big-bang/big-bang-winter-ceramic-sapphire-33-mm",
+    "sourceName": "Hublot",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Hublot",
+  "sourceURL": "https://www.hublot.com/en-ch/watches/big-bang/big-bang-winter-ceramic-sapphire-33-mm",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "hublot-682-sxt-2710-nr-1204-denim",
+  "brand": "Hublot",
+  "reference": "682.SXT.2710.NR.1204.DENIM",
+  "collection": "Big Bang",
+  "model": "Spirit of Big Bang Steel Denim Diamonds",
+  "caseDiameterMM": 32.0,
+  "caseMaterial": "Stainless Steel, Hand-finished Engraving Fabric Effect",
+  "waterResistanceMeters": 100,
+  "crystal": "Sapphire with Anti-reflective Treatment",
+  "dialColor": "Blue",
+  "powerReserveHours": 40,
+  "bracelet": "Black Rubber and Genuine Blue Denim Strap",
+  "calibre": "HUB1120",
+  "movementType": "Automatic",
+  "images": [
+   {
+    "url": "https://www.hublot.com/sites/default/files/styles/boutique_hero_image_mobile/public/2026-11/Spirit-of-Big-Bang-Steel-Denim-Diamonds-32-mm-Soldier_0.png?itok=x2UVD-ZG",
+    "sourceURL": "https://www.hublot.com/en-ch/watches/big-bang/spirit-of-big-bang-steel-denim-diamonds-32-mm",
+    "sourceName": "Hublot",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Hublot",
+  "sourceURL": "https://www.hublot.com/en-ch/watches/big-bang/spirit-of-big-bang-steel-denim-diamonds-32-mm",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "hublot-642-nxt-2710-nr-denim",
+  "brand": "Hublot",
+  "reference": "642.NXT.2710.NR.DENIM",
+  "collection": "Big Bang",
+  "model": "Spirit of Big Bang Titanium Denim",
+  "caseDiameterMM": 42.0,
+  "caseMaterial": "Titanium, Hand-finished Engraving Fabric Effect",
+  "waterResistanceMeters": 100,
+  "crystal": "Sapphire with Anti-reflective Treatment",
+  "dialColor": "Blue",
+  "powerReserveHours": 50,
+  "bracelet": "Black Rubber and Genuine Blue Denim Strap",
+  "calibre": "HUB4700",
+  "movementType": "Automatic",
+  "images": [
+   {
+    "url": "https://www.hublot.com/sites/default/files/styles/boutique_hero_image_mobile/public/2026-11/Spirit-of-Big-Bang-Titanium-Denim-42-mm-Soldier_0.png?itok=mS29Bmjm",
+    "sourceURL": "https://www.hublot.com/en-ch/watches/big-bang/spirit-of-big-bang-titanium-denim-42-mm",
+    "sourceName": "Hublot",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Hublot",
+  "sourceURL": "https://www.hublot.com/en-ch/watches/big-bang/spirit-of-big-bang-titanium-denim-42-mm",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "breitling-a173285b1l1a1",
+  "brand": "Breitling",
+  "reference": "A173285B1L1A1",
+  "collection": "Avenger",
+  "model": "Avenger Automatic 42",
+  "caseMaterial": "Stainless steel",
+  "waterResistanceMeters": 300,
+  "caseDiameterMM": 42.0,
+  "caseThicknessMM": 12.15,
+  "powerReserveHours": 38,
+  "calibre": "Breitling 17",
+  "movementType": "Self-winding mechanical",
+  "crystal": "Cambered sapphire, glareproofed both sides",
+  "bracelet": "Stainless steel",
+  "images": [
+   {
+    "url": "https://www-breitling.eu.saleor.cloud/media/thumbnails/products/a173285b1l1a1-soldier_3e0e4bbc_thumbnail_1024.webp",
+    "sourceURL": "https://www.breitling.com/us-en/watches/avenger/avenger-automatic-42-my23/A173285B1L1A1/",
+    "sourceName": "Breitling",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Breitling",
+  "sourceURL": "https://www.breitling.com/us-en/watches/avenger/avenger-automatic-42-my23/A173285B1L1A1/",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "breitling-a173285b1c1a1",
+  "brand": "Breitling",
+  "reference": "A173285B1C1A1",
+  "collection": "Avenger",
+  "model": "Avenger Automatic 42",
+  "caseMaterial": "Stainless steel",
+  "waterResistanceMeters": 300,
+  "caseDiameterMM": 42.0,
+  "caseThicknessMM": 12.15,
+  "powerReserveHours": 38,
+  "calibre": "Breitling 17",
+  "movementType": "Self-winding mechanical",
+  "crystal": "Cambered sapphire, glareproofed both sides",
+  "bracelet": "Stainless steel",
+  "images": [
+   {
+    "url": "https://www-breitling.eu.saleor.cloud/media/thumbnails/products/a173285b1c1a1-soldier_c87d4c0a_thumbnail_1024.webp",
+    "sourceURL": "https://www.breitling.com/us-en/watches/avenger/avenger-automatic-42-my23/A173285B1C1A1/",
+    "sourceName": "Breitling",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Breitling",
+  "sourceURL": "https://www.breitling.com/us-en/watches/avenger/avenger-automatic-42-my23/A173285B1C1A1/",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "breitling-a173285b1b1a1",
+  "brand": "Breitling",
+  "reference": "A173285B1B1A1",
+  "collection": "Avenger",
+  "model": "Avenger Automatic 42",
+  "caseMaterial": "Stainless steel",
+  "waterResistanceMeters": 300,
+  "caseDiameterMM": 42.0,
+  "caseThicknessMM": 12.15,
+  "powerReserveHours": 38,
+  "calibre": "Breitling 17",
+  "movementType": "Self-winding mechanical",
+  "crystal": "Cambered sapphire, glareproofed both sides",
+  "bracelet": "Stainless steel",
+  "images": [
+   {
+    "url": "https://www-breitling.eu.saleor.cloud/media/thumbnails/products/a173285b1b1a1-soldier_fb5b0183_thumbnail_1024.webp",
+    "sourceURL": "https://www.breitling.com/us-en/watches/avenger/avenger-automatic-42-my23/A173285B1B1A1/",
+    "sourceName": "Breitling",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Breitling",
+  "sourceURL": "https://www.breitling.com/us-en/watches/avenger/avenger-automatic-42-my23/A173285B1B1A1/",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "breitling-a17375171c1a1",
+  "brand": "Breitling",
+  "reference": "A17375171C1A1",
+  "collection": "Superocean",
+  "model": "Superocean Automatic 42",
+  "caseMaterial": "Stainless steel",
+  "waterResistanceMeters": 300,
+  "caseDiameterMM": 42.0,
+  "caseThicknessMM": 12.56,
+  "powerReserveHours": 38,
+  "calibre": "Breitling 17",
+  "movementType": "Self-winding mechanical",
+  "crystal": "Cambered sapphire, glareproofed both sides",
+  "bracelet": "Stainless steel",
+  "images": [
+   {
+    "url": "https://www-breitling.eu.saleor.cloud/media/thumbnails/products/a17375171c1a1-soldier_47703289_thumbnail_1024.webp",
+    "sourceURL": "https://www.breitling.com/us-en/watches/superocean/superocean-automatic-42/A17375171C1A1/",
+    "sourceName": "Breitling",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Breitling",
+  "sourceURL": "https://www.breitling.com/us-en/watches/superocean/superocean-automatic-42/A17375171C1A1/",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "breitling-a17375251b1a1",
+  "brand": "Breitling",
+  "reference": "A17375251B1A1",
+  "collection": "Superocean",
+  "model": "Superocean Automatic 42",
+  "caseMaterial": "Stainless steel",
+  "waterResistanceMeters": 300,
+  "caseDiameterMM": 42.0,
+  "caseThicknessMM": 12.56,
+  "powerReserveHours": 38,
+  "calibre": "Breitling 17",
+  "movementType": "Self-winding mechanical",
+  "crystal": "Cambered sapphire, glareproofed both sides",
+  "bracelet": "Stainless steel",
+  "images": [
+   {
+    "url": "https://www-breitling.eu.saleor.cloud/media/thumbnails/products/a17375251b1a1-soldier_6ac83306_thumbnail_1024.webp",
+    "sourceURL": "https://www.breitling.com/us-en/watches/superocean/superocean-automatic-42-my22/A17375251B1A1/",
+    "sourceName": "Breitling",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Breitling",
+  "sourceURL": "https://www.breitling.com/us-en/watches/superocean/superocean-automatic-42-my22/A17375251B1A1/",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "hamilton-h24645330",
+  "brand": "Hamilton",
+  "reference": "H24645330",
+  "model": "Ventura Edge Skeleton",
+  "calibre": "H-10-S",
+  "collection": "Ventura",
+  "movementType": "Automatic",
+  "caseThicknessMM": 13.8,
+  "dialColor": "Black",
+  "caseMaterial": "Stainless steel",
+  "crystal": "Sapphire",
+  "powerReserveHours": 80,
+  "waterResistanceMeters": 50,
+  "images": [
+   {
+    "url": "https://www.hamiltonwatch.com/media/catalog/product/h/2/h24645330.png",
+    "sourceURL": "https://www.hamiltonwatch.com/en-ch/h24645330-ventura-skeleton-auto.html",
+    "sourceName": "Hamilton",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Hamilton",
+  "sourceURL": "https://www.hamiltonwatch.com/en-ch/h24645330-ventura-skeleton-auto.html",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "hamilton-h64475521",
+  "brand": "Hamilton",
+  "reference": "H64475521",
+  "model": "Khaki Field King Auto",
+  "calibre": "H-40",
+  "collection": "Khaki Field",
+  "movementType": "Automatic",
+  "complications": [
+   "Date",
+   "Day"
+  ],
+  "caseDiameterMM": 40.0,
+  "caseThicknessMM": 11.8,
+  "dialColor": "Beige",
+  "caseMaterial": "Stainless steel",
+  "crystal": "Sapphire",
+  "powerReserveHours": 80,
+  "waterResistanceMeters": 100,
+  "images": [
+   {
+    "url": "https://www.hamiltonwatch.com/media/catalog/product/h/6/h64475521.png",
+    "sourceURL": "https://www.hamiltonwatch.com/en-ch/h64475521-khaki-field-day-date-auto.html",
+    "sourceName": "Hamilton",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Hamilton",
+  "sourceURL": "https://www.hamiltonwatch.com/en-ch/h64475521-khaki-field-day-date-auto.html",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "hamilton-h64475530",
+  "brand": "Hamilton",
+  "reference": "H64475530",
+  "model": "Khaki Field King Day Date Auto",
+  "calibre": "H-40",
+  "collection": "Khaki Field",
+  "movementType": "Automatic",
+  "caseDiameterMM": 40.0,
+  "caseThicknessMM": 11.15,
+  "dialColor": "Black",
+  "caseMaterial": "Stainless steel",
+  "crystal": "Sapphire",
+  "powerReserveHours": 80,
+  "waterResistanceMeters": 100,
+  "images": [
+   {
+    "url": "https://www.hamiltonwatch.com/media/catalog/product/h/6/h64475530.png",
+    "sourceURL": "https://www.hamiltonwatch.com/en-ch/h64475530-khaki-field-day-date-auto.html",
+    "sourceName": "Hamilton",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Hamilton",
+  "sourceURL": "https://www.hamiltonwatch.com/en-ch/h64475530-khaki-field-day-date-auto.html",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "longines-l3-837-1-22-9",
+  "brand": "Longines",
+  "reference": "L3.837.1.22.9",
+  "collection": "Conquest Chronograph",
+  "model": "Conquest Chrono Ski Edition 2027",
+  "caseDiameterMM": 41.0,
+  "powerReserveHours": 66,
+  "images": [
+   {
+    "url": "https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-conquest-chrono-ski-edition-2027-l3-837-1-22-9-73ac7a-hero.png",
+    "sourceURL": "https://www.longines.com/en-us/p/watch-conquest-chronograph-l3-837-1-22-9",
+    "sourceName": "Longines",
+    "type": "front"
+   },
+   {
+    "url": "https://api.ecom.longines.com/media/catalog/product/c/o/conquest-chrono-ski-edition-2027-l3-837-1-22-9-detailed-view-2000x2000-1-f3a671.jpg",
+    "sourceURL": "https://www.longines.com/en-us/p/watch-conquest-chronograph-l3-837-1-22-9",
+    "sourceName": "Longines",
+    "type": "angle"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Longines",
+  "sourceURL": "https://www.longines.com/en-us/p/watch-conquest-chronograph-l3-837-1-22-9",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "longines-l2-449-4-89-2",
+  "brand": "Longines",
+  "reference": "L2.449.4.89.2",
+  "collection": "Master Collection",
+  "model": "The Longines Master Collection Year Of The Goat Edition",
+  "caseDiameterMM": 30.0,
+  "powerReserveHours": 45,
+  "images": [
+   {
+    "url": "https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-the-longines-master-collection-year-of-the-goat-edition-l2-449-4-89-2-e1b358-hero.png",
+    "sourceURL": "https://www.longines.com/en-us/p/watch-the-longines-master-collection-l2-449-4-89-2",
+    "sourceName": "Longines",
+    "type": "front"
+   },
+   {
+    "url": "https://api.ecom.longines.com/media/catalog/product/t/h/the-longines-master-collection-year-of-the-goat-edition-l2-449-4-89-2-detailed-view-2000x2000-1-1c4c52.jpg",
+    "sourceURL": "https://www.longines.com/en-us/p/watch-the-longines-master-collection-l2-449-4-89-2",
+    "sourceName": "Longines",
+    "type": "angle"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Longines",
+  "sourceURL": "https://www.longines.com/en-us/p/watch-the-longines-master-collection-l2-449-4-89-2",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "longines-l2-950-4-69-2",
+  "brand": "Longines",
+  "reference": "L2.950.4.69.2",
+  "collection": "Master Collection",
+  "model": "The Longines Master Collection Year Of The Goat Edition",
+  "caseDiameterMM": 41.0,
+  "powerReserveHours": 72,
+  "images": [
+   {
+    "url": "https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-the-longines-master-collection-year-of-the-goat-edition-l2-950-4-69-2-2613a7-hero.png",
+    "sourceURL": "https://www.longines.com/en-us/p/watch-the-longines-master-collection-l2-950-4-69-2",
+    "sourceName": "Longines",
+    "type": "front"
+   },
+   {
+    "url": "https://api.ecom.longines.com/media/catalog/product/t/h/the-longines-master-collection-year-of-the-goat-edition-l2-950-4-69-2-detailed-view-2000x2000-2-6664ce.jpg",
+    "sourceURL": "https://www.longines.com/en-us/p/watch-the-longines-master-collection-l2-950-4-69-2",
+    "sourceName": "Longines",
+    "type": "angle"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Longines",
+  "sourceURL": "https://www.longines.com/en-us/p/watch-the-longines-master-collection-l2-950-4-69-2",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "tissot-t149-452-21-051-00",
+  "brand": "Tissot",
+  "reference": "T149.452.21.051.00",
+  "model": "PR516 GMT",
+  "collection": "Sport",
+  "caseThicknessMM": 11.9,
+  "waterResistanceMeters": 100,
+  "caseMaterial": "316L stainless steel",
+  "crystal": "Sapphire with one antireflective coating on bottom side",
+  "movementType": "Quartz three hands",
+  "dialColor": "Black",
+  "caseDiameterMM": 40.0,
+  "images": [
+   {
+    "url": "https://www.tissotwatches.com/on/demandware.static/-/Sites-Tissot-Catalogue/default/dw0db561ad/product-pictures/41f39499-74e5-4eb2-aa79-81f914abcb1d_T149-452-21-051-00_Shadow.png",
+    "sourceURL": "https://www.tissotwatches.com/en-gb/T1494522105100.html",
+    "sourceName": "Tissot",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Tissot",
+  "sourceURL": "https://www.tissotwatches.com/en-gb/T1494522105100.html",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "tissot-t149-452-21-051-01",
+  "brand": "Tissot",
+  "reference": "T149.452.21.051.01",
+  "model": "PR516 GMT",
+  "collection": "Sport",
+  "caseThicknessMM": 11.9,
+  "waterResistanceMeters": 100,
+  "caseMaterial": "316L stainless steel & PVD coating",
+  "crystal": "Sapphire with one antireflective coating on bottom side",
+  "movementType": "Quartz three hands",
+  "dialColor": "Black",
+  "caseDiameterMM": 40.0,
+  "images": [
+   {
+    "url": "https://www.tissotwatches.com/on/demandware.static/-/Sites-Tissot-Catalogue/default/dw1ff737e0/product-pictures/010ea452-984e-40f6-baa6-4ca9b6f90b81_T149-452-21-051-01_Shadow.png",
+    "sourceURL": "https://www.tissotwatches.com/en-gb/T1494522105101.html",
+    "sourceName": "Tissot",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Tissot",
+  "sourceURL": "https://www.tissotwatches.com/en-gb/T1494522105101.html",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "tissot-t149-452-27-051-00",
+  "brand": "Tissot",
+  "reference": "T149.452.27.051.00",
+  "model": "PR516 GMT",
+  "collection": "Sport",
+  "caseThicknessMM": 11.9,
+  "waterResistanceMeters": 100,
+  "caseMaterial": "316L stainless steel",
+  "crystal": "Sapphire with one antireflective coating on bottom side",
+  "movementType": "Quartz three hands",
+  "dialColor": "Black / Grey",
+  "caseDiameterMM": 40.0,
+  "images": [
+   {
+    "url": "https://www.tissotwatches.com/on/demandware.static/-/Sites-Tissot-Catalogue/default/dwa62df1dc/product-pictures/4bab3079-c184-4dab-a86b-37ced67dda07_T149-452-27-051-00_Shadow.png",
+    "sourceURL": "https://www.tissotwatches.com/en-gb/T1494522705100.html",
+    "sourceName": "Tissot",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Tissot",
+  "sourceURL": "https://www.tissotwatches.com/en-gb/T1494522705100.html",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "frederique-constant-fc-975n3h6",
+  "brand": "Frederique Constant",
+  "reference": "FC-975N3H6",
+  "collection": "Manufacture",
+  "model": "Classic Tourbillon Perpetual Calendar",
+  "caseMaterial": "Stainless steel",
+  "caseDiameterMM": 40.0,
+  "caseThicknessMM": 12.69,
+  "waterResistanceMeters": 50,
+  "bracelet": "Alligator leather",
+  "movementType": "Automatic",
+  "powerReserveHours": 38,
+  "calibre": "FC-975",
+  "complications": [
+   "Hours",
+   "Minutes",
+   "Date",
+   "Day",
+   "Month",
+   "Leap year",
+   "60 seconds tourbillon"
+  ],
+  "images": [
+   {
+    "url": "https://frederiqueconstant.com/wp-content/uploads/others/FC-975N3H6_Front_Web.webp",
+    "sourceURL": "https://frederiqueconstant.com/watches/collection/manufacture/manufacture_classic-tourbillon-perpetual-calendar/fc-975n3h6/",
+    "sourceName": "Frederique Constant",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Frederique Constant",
+  "sourceURL": "https://frederiqueconstant.com/watches/collection/manufacture/manufacture_classic-tourbillon-perpetual-calendar/fc-975n3h6/",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "breguet-7155bh-55-996-08",
+  "brand": "Breguet",
+  "reference": "7155BH/55/996 08",
+  "collection": "Classique",
+  "model": "Classique 7155",
+  "caseDiameterMM": 38.0,
+  "caseMaterial": "18K Breguet gold",
+  "powerReserveHours": 45,
+  "caseThicknessMM": 7.5,
+  "waterResistanceMeters": 30,
+  "bracelet": "Alligator",
+  "calibre": "502.3",
+  "movementType": "Automatic",
+  "images": [
+   {
+    "url": "https://www.breguet.com/sites/default/files/styles/wide/public/images/BREGUET_CLASSIQUE_7155BH5599608_SOLDAT%20FACE.png?itok=QDHivClw",
+    "sourceURL": "https://www.breguet.com/en/watches/classique/classique-7155/7155bh5599608",
+    "sourceName": "Breguet",
+    "type": "front"
+   },
+   {
+    "url": "https://www.breguet.com/sites/default/files/images/BREGUET_CLASSIQUE_7155BH5599608_DOS.png?im=Resize,height=752",
+    "sourceURL": "https://www.breguet.com/en/watches/classique/classique-7155/7155bh5599608",
+    "sourceName": "Breguet",
+    "type": "caseback"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Breguet",
+  "sourceURL": "https://www.breguet.com/en/watches/classique/classique-7155/7155bh5599608",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "breguet-3755pr-1e-9v6",
+  "brand": "Breguet",
+  "reference": "3755PR/1E/9V6",
+  "collection": "Classique",
+  "model": "Classique Tourbillon Squelette 3755",
+  "caseDiameterMM": 39.0,
+  "caseMaterial": "Platinum",
+  "caseThicknessMM": 10.3,
+  "waterResistanceMeters": 30,
+  "bracelet": "Alligator",
+  "calibre": "558 QPSQ",
+  "images": [
+   {
+    "url": "https://www.breguet.com/sites/default/files/styles/wide/public/images/3755PR1E9V6_SOLDAT_MAPS.png?itok=RhwTDc9W",
+    "sourceURL": "https://www.breguet.com/en/watches/classique/classique-tourbillon-squelette-3755/3755pr1e9v6",
+    "sourceName": "Breguet",
+    "type": "front"
+   },
+   {
+    "url": "https://www.breguet.com/sites/default/files/images/3755PR1E9V6_dos.png?im=Resize,height=752",
+    "sourceURL": "https://www.breguet.com/en/watches/classique/classique-tourbillon-squelette-3755/3755pr1e9v6",
+    "sourceName": "Breguet",
+    "type": "caseback"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Breguet",
+  "sourceURL": "https://www.breguet.com/en/watches/classique/classique-tourbillon-squelette-3755/3755pr1e9v6",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "ap-75150ow-oo-01",
+  "brand": "Audemars Piguet",
+  "reference": "75150OW.OO.01",
+  "collection": "150 Heritage",
+  "caseMaterial": "18-carat white gold",
+  "caseDiameterMM": 50.0,
+  "complications": [
+   "Grande Sonnerie Supersonnerie",
+   "Minute repeater",
+   "Tourbillon",
+   "Flyback chronograph",
+   "Split-seconds chronograph",
+   "Astronomical moon",
+   "Moon phases",
+   "Large date",
+   "Hours",
+   "Minutes"
+  ],
+  "movementType": "Hand-Wound",
+  "powerReserveHours": 60,
+  "calibre": "1150",
+  "crystal": "Sapphire",
+  "images": [
+   {
+    "url": "https://dynamicmedia.audemarspiguet.com/is/image/audemarspiguet/watch-1275?size=1400,0&fmt=png-alpha&dpr=off",
+    "sourceURL": "https://www.audemarspiguet.com/com/en/watch-collection/150-heritage/75150OW.OO.01",
+    "sourceName": "Audemars Piguet",
+    "type": "front"
+   },
+   {
+    "url": "https://dynamicmedia.audemarspiguet.com/is/image/audemarspiguet/watch-1275?size=1400,0&fmt=png-alpha&dpr=off",
+    "sourceURL": "https://www.audemarspiguet.com/com/en/watch-collection/150-heritage/75150OW.OO.01",
+    "sourceName": "Audemars Piguet",
+    "type": "wrist"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Audemars Piguet",
+  "sourceURL": "https://www.audemarspiguet.com/com/en/watch-collection/150-heritage/75150OW.OO.01",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "vc-4300v-220r-h190",
+  "brand": "Vacheron Constantin",
+  "reference": "4300V/220R-H190",
+  "collection": "Overseas",
+  "model": "Perpetual Calendar Ultra-Thin Skeleton",
+  "caseDiameterMM": 41.5,
+  "caseThicknessMM": 8.1,
+  "waterResistanceMeters": 50,
+  "crystal": "Sapphire",
+  "dialColor": "Blue",
+  "bracelet": "18K pink gold (Polished/satin-finished)",
+  "calibre": "1120/3 QPSQN/1",
+  "movementType": "Self-winding",
+  "complications": [
+   "Leap year by 48 months counter",
+   "Minutes",
+   "Perpetual calendar by hands",
+   "Hand-type month",
+   "Hand-type day",
+   "Hours",
+   "Moon phase"
+  ],
+  "powerReserveHours": 40,
+  "caseMaterial": "Pink Gold",
+  "images": [
+   {
+    "url": "https://www.vacheron-constantin.com/dam/rcq/vac/zS/8Q/Bp/AJ/RG/Sb/uV/VU/Br/6T/nw/zS8QBpAJRGSbuVVUBr6Tnw.png.transform.vacdetail.png",
+    "sourceURL": "https://www.vacheron-constantin.com/us/en/collections/overseas/4300v-220r-h190.html",
+    "sourceName": "Vacheron Constantin",
+    "type": "front"
+   },
+   {
+    "url": "https://www.vacheron-constantin.com/dam/rcq/vac/EI/rg/52/fU/TZ/mh/8S/JB/BZ/Tn/fw/EIrg52fUTZmh8SJBBZTnfw.jpeg.transform.vacdetail.jpeg",
+    "sourceURL": "https://www.vacheron-constantin.com/us/en/collections/overseas/4300v-220r-h190.html",
+    "sourceName": "Vacheron Constantin",
+    "type": "angle"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Vacheron Constantin",
+  "sourceURL": "https://www.vacheron-constantin.com/us/en/collections/overseas/4300v-220r-h190.html",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "omega-220-10-38-20-12-001",
+  "brand": "Omega",
+  "reference": "220.10.38.20.12.001",
+  "collection": "Seamaster",
+  "caseThicknessMM": 12.26,
+  "caseDiameterMM": 38.0,
+  "caseMaterial": "Steel",
+  "dialColor": "Saffron",
+  "crystal": "Domed scratch‑resistant sapphire crystal with anti‑reflective treatment on both sides",
+  "waterResistanceMeters": 150,
+  "calibre": "Omega 8800",
+  "movementType": "Self winding",
+  "powerReserveHours": 55,
+  "bracelet": "Steel",
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "OMEGA",
+  "sourceURL": "https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-shades-co-axial-master-chronometer-38-mm-22010382012001",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-93-12-01-03-30",
+  "brand": "Glashütte Original",
+  "reference": "1-93-12-01-03-30",
+  "collection": "Pano",
+  "model": "PanoLunarTourbillon – Limited Edition",
+  "complications": [
+   "Panorama date",
+   "Moon phase",
+   "Tourbillon"
+  ],
+  "powerReserveHours": 48,
+  "waterResistanceMeters": 50,
+  "crystal": "Sapphire",
+  "bracelet": "Leather strap",
+  "caseMaterial": "Platinum",
+  "caseDiameterMM": 40.0,
+  "caseThicknessMM": 13.1,
+  "movementType": "Automatic",
+  "calibre": "93-12",
+  "dialColor": "Silver",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/4931f823-2924-4846-9c21-a2319ddf6950/PanoLunarTourbillon-Limited-Edition?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/pano/panolunartourbillon-limited-edition-1-93-12-01-03-30",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/pano/panolunartourbillon-limited-edition-1-93-12-01-03-30",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-90-12-02-12-02",
+  "brand": "Glashütte Original",
+  "reference": "1-90-12-02-12-02",
+  "collection": "Pano",
+  "model": "PanoMatic Luna",
+  "complications": [
+   "Panorama date",
+   "Moon phase"
+  ],
+  "powerReserveHours": 42,
+  "waterResistanceMeters": 30,
+  "crystal": "Sapphire",
+  "bracelet": "Leather strap",
+  "caseMaterial": "Stainless steel",
+  "caseDiameterMM": 39.4,
+  "caseThicknessMM": 12.0,
+  "movementType": "Automatic",
+  "calibre": "90-12",
+  "dialColor": "Tahitian",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/e5717fce-f821-4705-92c6-9c7043fdc17b/PanoMatic-Luna?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/pano/panomatic-luna-1-90-12-02-12-02",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/pano/panomatic-luna-1-90-12-02-12-02",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-90-12-02-12-04",
+  "brand": "Glashütte Original",
+  "reference": "1-90-12-02-12-04",
+  "collection": "Pano",
+  "model": "PanoMatic Luna",
+  "complications": [
+   "Panorama date",
+   "Moon phase"
+  ],
+  "powerReserveHours": 42,
+  "waterResistanceMeters": 30,
+  "crystal": "Sapphire",
+  "bracelet": "Rubber strap",
+  "caseMaterial": "Stainless steel",
+  "caseDiameterMM": 39.4,
+  "caseThicknessMM": 12.0,
+  "movementType": "Automatic",
+  "calibre": "90-12",
+  "dialColor": "Tahitian",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/4a4cc3ce-c213-407d-95da-1a52da6c7450/PanoMatic-Luna?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/pano/panomatic-luna-1-90-12-02-12-04",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/pano/panomatic-luna-1-90-12-02-12-04",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-36-16-40-03-01",
+  "brand": "Glashütte Original",
+  "reference": "1-36-16-40-03-01",
+  "collection": "Senator",
+  "model": "Senator Aventurine",
+  "powerReserveHours": 100,
+  "waterResistanceMeters": 50,
+  "crystal": "Sapphire",
+  "bracelet": "Leather strap",
+  "caseMaterial": "Platinum",
+  "caseDiameterMM": 40.0,
+  "caseThicknessMM": 10.2,
+  "movementType": "Automatic",
+  "calibre": "36-16",
+  "dialColor": "Blue",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/eb242fb5-dce3-44a3-8590-8e330ca8cbc1/Senator-Aventurine-Art-Deco-Blue?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/senator/senator-aventurine-1-36-16-40-03-01",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/senator/senator-aventurine-1-36-16-40-03-01",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-36-16-41-05-01",
+  "brand": "Glashütte Original",
+  "reference": "1-36-16-41-05-01",
+  "collection": "Senator",
+  "model": "Senator Aventurine",
+  "powerReserveHours": 100,
+  "waterResistanceMeters": 50,
+  "crystal": "Sapphire",
+  "bracelet": "Leather strap",
+  "caseMaterial": "Red gold",
+  "caseDiameterMM": 40.0,
+  "caseThicknessMM": 10.2,
+  "movementType": "Automatic",
+  "calibre": "36-16",
+  "dialColor": "Green",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/296b4132-dca2-41ce-bf00-d3581804f27f/Senator-Aventurine-Art-Nouveau-Green?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/senator/senator-aventurine-1-36-16-41-05-01",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/senator/senator-aventurine-1-36-16-41-05-01",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-37-24-01-02-61",
+  "brand": "Glashütte Original",
+  "reference": "1-37-24-01-02-61",
+  "collection": "Senator",
+  "model": "Senator Chronograph",
+  "complications": [
+   "Chronograph",
+   "Flyback",
+   "Panorama date"
+  ],
+  "powerReserveHours": 70,
+  "waterResistanceMeters": 50,
+  "crystal": "Sapphire",
+  "bracelet": "Leather strap",
+  "caseMaterial": "Stainless steel",
+  "caseDiameterMM": 41.0,
+  "caseThicknessMM": 12.9,
+  "movementType": "Automatic",
+  "calibre": "37-24",
+  "dialColor": "Silver",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/98a3f5a1-4a6a-4951-9834-c04c8ae9f031/Senator-Chronograph?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/senator/senator-chronograph-1-37-24-01-02-61",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/senator/senator-chronograph-1-37-24-01-02-61",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-37-24-01-02-64",
+  "brand": "Glashütte Original",
+  "reference": "1-37-24-01-02-64",
+  "collection": "Senator",
+  "model": "Senator Chronograph",
+  "complications": [
+   "Chronograph",
+   "Flyback",
+   "Panorama date"
+  ],
+  "powerReserveHours": 70,
+  "waterResistanceMeters": 50,
+  "crystal": "Sapphire",
+  "bracelet": "Textile strap",
+  "caseMaterial": "Stainless steel",
+  "caseDiameterMM": 41.0,
+  "caseThicknessMM": 12.9,
+  "movementType": "Automatic",
+  "calibre": "37-24",
+  "dialColor": "Silver",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/daeda5dc-3dd9-4f4d-b448-dd5097720241/Senator-Chronograph?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/senator/senator-chronograph-1-37-24-01-02-64",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/senator/senator-chronograph-1-37-24-01-02-64",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-37-24-01-02-71",
+  "brand": "Glashütte Original",
+  "reference": "1-37-24-01-02-71",
+  "collection": "Senator",
+  "model": "Senator Chronograph",
+  "complications": [
+   "Chronograph",
+   "Flyback",
+   "Panorama date"
+  ],
+  "powerReserveHours": 70,
+  "waterResistanceMeters": 50,
+  "bracelet": "Metal",
+  "caseMaterial": "Stainless steel",
+  "caseDiameterMM": 41.0,
+  "caseThicknessMM": 12.9,
+  "movementType": "Automatic",
+  "calibre": "37-24",
+  "dialColor": "Silver",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/9e572e55-7d41-46a2-83b7-cade9457b2ea/Senator-Chronograph?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/senator/senator-chronograph-1-37-24-01-02-71",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/senator/senator-chronograph-1-37-24-01-02-71",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-37-24-20-12-61",
+  "brand": "Glashütte Original",
+  "reference": "1-37-24-20-12-61",
+  "collection": "Senator",
+  "model": "Senator Chronograph Navigator",
+  "complications": [
+   "Chronograph",
+   "Flyback",
+   "Panorama date"
+  ],
+  "powerReserveHours": 70,
+  "waterResistanceMeters": 50,
+  "crystal": "Sapphire",
+  "bracelet": "Leather strap",
+  "caseMaterial": "Stainless steel",
+  "caseDiameterMM": 41.0,
+  "caseThicknessMM": 12.9,
+  "movementType": "Automatic",
+  "calibre": "37-24",
+  "dialColor": "Black",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/3b9827f9-0855-479f-8326-67338ec30992/Senator-Chrongraph-Navigator?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/senator/senator-chronograph-navigator-1-37-24-20-12-61",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/senator/senator-chronograph-navigator-1-37-24-20-12-61",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-37-24-20-12-64",
+  "brand": "Glashütte Original",
+  "reference": "1-37-24-20-12-64",
+  "collection": "Senator",
+  "model": "Senator Chronograph Navigator",
+  "complications": [
+   "Chronograph",
+   "Flyback",
+   "Panorama date"
+  ],
+  "powerReserveHours": 70,
+  "waterResistanceMeters": 50,
+  "crystal": "Sapphire",
+  "bracelet": "Textile strap",
+  "caseMaterial": "Stainless steel",
+  "caseDiameterMM": 41.0,
+  "caseThicknessMM": 12.9,
+  "movementType": "Automatic",
+  "calibre": "37-24",
+  "dialColor": "Black",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/0ea17bdc-b6a8-4b7f-8419-5171f7d90b88/Senator-Chrongraph-Navigator?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/senator/senator-chronograph-navigator-1-37-24-20-12-64",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/senator/senator-chronograph-navigator-1-37-24-20-12-64",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-37-24-20-12-71",
+  "brand": "Glashütte Original",
+  "reference": "1-37-24-20-12-71",
+  "collection": "Senator",
+  "model": "Senator Chronograph Navigator",
+  "complications": [
+   "Chronograph",
+   "Flyback",
+   "Panorama date"
+  ],
+  "powerReserveHours": 70,
+  "waterResistanceMeters": 50,
+  "bracelet": "Metal",
+  "caseMaterial": "Stainless steel",
+  "caseDiameterMM": 41.0,
+  "caseThicknessMM": 12.9,
+  "movementType": "Automatic",
+  "calibre": "37-24",
+  "dialColor": "Black",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/692680ba-d4d0-4ffa-bccb-c8698da353ab/Senator-Chrongraph-Navigator?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/senator/senator-chronograph-navigator-1-37-24-20-12-71",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/senator/senator-chronograph-navigator-1-37-24-20-12-71",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-36-04-01-02-30",
+  "brand": "Glashütte Original",
+  "reference": "1-36-04-01-02-30",
+  "collection": "Senator",
+  "model": "Senator Excellence Panorama Date Moon Phase",
+  "complications": [
+   "Panorama date",
+   "Moon phase"
+  ],
+  "powerReserveHours": 100,
+  "waterResistanceMeters": 50,
+  "crystal": "Sapphire",
+  "bracelet": "Textile strap",
+  "caseMaterial": "Stainless steel",
+  "caseDiameterMM": 40.0,
+  "caseThicknessMM": 12.2,
+  "movementType": "Automatic",
+  "calibre": "36-04",
+  "dialColor": "Silver",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/ea66dd0a-7f9c-4428-8099-eae28eee45ef/Senator-Excellence-Panorama-Date-Moon-Phase?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/senator/senator-excellence-panorama-date-moon-phase-1-36-04-01-02-30",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/senator/senator-excellence-panorama-date-moon-phase-1-36-04-01-02-30",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-36-04-01-02-34",
+  "brand": "Glashütte Original",
+  "reference": "1-36-04-01-02-34",
+  "collection": "Senator",
+  "model": "Senator Excellence Panorama Date Moon Phase",
+  "complications": [
+   "Panorama date",
+   "Moon phase"
+  ],
+  "powerReserveHours": 100,
+  "waterResistanceMeters": 50,
+  "crystal": "Sapphire",
+  "bracelet": "Textile strap",
+  "caseMaterial": "Stainless steel",
+  "caseDiameterMM": 40.0,
+  "caseThicknessMM": 12.2,
+  "movementType": "Automatic",
+  "calibre": "36-04",
+  "dialColor": "Silver",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/b8d80900-afb0-4f97-87a9-49f886318e77/Senator-Excellence-Panorama-Date-Moon-Phase?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/senator/senator-excellence-panorama-date-moon-phase-1-36-04-01-02-34",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/senator/senator-excellence-panorama-date-moon-phase-1-36-04-01-02-34",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-36-04-01-02-61",
+  "brand": "Glashütte Original",
+  "reference": "1-36-04-01-02-61",
+  "collection": "Senator",
+  "model": "Senator Excellence Panorama Date Moon Phase",
+  "complications": [
+   "Panorama date",
+   "Moon phase"
+  ],
+  "powerReserveHours": 100,
+  "waterResistanceMeters": 50,
+  "crystal": "Sapphire",
+  "bracelet": "Leather strap",
+  "caseMaterial": "Stainless steel",
+  "caseDiameterMM": 40.0,
+  "caseThicknessMM": 12.2,
+  "movementType": "Automatic",
+  "calibre": "36-04",
+  "dialColor": "Silver",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/7030443d-0809-401a-b1c4-ad1fdce823d0/Senator-Excellence-Panorama-Date-Moon-Phase?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/senator/senator-excellence-panorama-date-moon-phase-1-36-04-01-02-61",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/senator/senator-excellence-panorama-date-moon-phase-1-36-04-01-02-61",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-36-04-01-02-71",
+  "brand": "Glashütte Original",
+  "reference": "1-36-04-01-02-71",
+  "collection": "Senator",
+  "model": "Senator Excellence Panorama Date Moon Phase",
+  "complications": [
+   "Panorama date",
+   "Moon phase"
+  ],
+  "powerReserveHours": 100,
+  "waterResistanceMeters": 50,
+  "crystal": "Sapphire",
+  "bracelet": "Metal",
+  "caseMaterial": "Stainless steel",
+  "caseDiameterMM": 40.0,
+  "caseThicknessMM": 12.2,
+  "movementType": "Automatic",
+  "calibre": "36-04",
+  "dialColor": "Silver",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/d8cd2cb4-a314-4e6a-b7c1-dff0f6da12ff/Senator-Excellence-Panorama-Date-Moon-Phase?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/senator/senator-excellence-panorama-date-moon-phase-1-36-04-01-02-71",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/senator/senator-excellence-panorama-date-moon-phase-1-36-04-01-02-71",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-36-24-06-02-61",
+  "brand": "Glashütte Original",
+  "reference": "1-36-24-06-02-61",
+  "collection": "Senator",
+  "model": "Senator Excellence Panorama Date Moon Phase",
+  "complications": [
+   "Panorama date",
+   "Moon phase"
+  ],
+  "powerReserveHours": 100,
+  "waterResistanceMeters": 50,
+  "crystal": "Sapphire",
+  "bracelet": "Leather strap & synthetic strap",
+  "caseMaterial": "Stainless steel",
+  "caseDiameterMM": 40.0,
+  "caseThicknessMM": 12.2,
+  "movementType": "Automatic",
+  "calibre": "36-24",
+  "dialColor": "Green",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/8aa916df-6bce-46ce-a6cb-2c3c1968cf94/Senator-Excellence-Panorama-Date-Moon-Phase-WeChat?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/senator/senator-excellence-panorama-date-moon-phase-1-36-24-06-02-61",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/senator/senator-excellence-panorama-date-moon-phase-1-36-24-06-02-61",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-36-02-01-02-61",
+  "brand": "Glashütte Original",
+  "reference": "1-36-02-01-02-61",
+  "collection": "Senator",
+  "model": "Senator Excellence Perpetual Calendar",
+  "complications": [
+   "Panorama date",
+   "Moon phase",
+   "Perpetual calendar"
+  ],
+  "powerReserveHours": 100,
+  "waterResistanceMeters": 50,
+  "crystal": "Sapphire",
+  "bracelet": "Leather strap",
+  "caseMaterial": "Stainless steel",
+  "caseDiameterMM": 42.0,
+  "caseThicknessMM": 12.8,
+  "movementType": "Automatic",
+  "calibre": "36-02",
+  "dialColor": "Silver",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/0ad78190-5733-4efb-8c30-79851c41beba/Senator-Excellence-Perpetual-Calendar?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/senator/senator-excellence-perpetual-calendar-1-36-02-01-02-61",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/senator/senator-excellence-perpetual-calendar-1-36-02-01-02-61",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-36-02-01-02-66",
+  "brand": "Glashütte Original",
+  "reference": "1-36-02-01-02-66",
+  "collection": "Senator",
+  "model": "Senator Excellence Perpetual Calendar",
+  "complications": [
+   "Panorama date",
+   "Moon phase",
+   "Perpetual calendar"
+  ],
+  "powerReserveHours": 100,
+  "waterResistanceMeters": 50,
+  "crystal": "Sapphire",
+  "bracelet": "Textile strap",
+  "caseMaterial": "Stainless steel",
+  "caseDiameterMM": 42.0,
+  "caseThicknessMM": 12.8,
+  "movementType": "Automatic",
+  "calibre": "36-02",
+  "dialColor": "Silver",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/318ef0ea-9b42-4f07-85b8-c13b22ec5591/Senator-Excellence-PC_DIAL__white_SyS_grey?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/senator/senator-excellence-perpetual-calendar-1-36-02-01-02-66",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/senator/senator-excellence-perpetual-calendar-1-36-02-01-02-66",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-36-02-01-02-71",
+  "brand": "Glashütte Original",
+  "reference": "1-36-02-01-02-71",
+  "collection": "Senator",
+  "model": "Senator Excellence Perpetual Calendar",
+  "complications": [
+   "Panorama date",
+   "Moon phase",
+   "Perpetual calendar"
+  ],
+  "powerReserveHours": 100,
+  "waterResistanceMeters": 50,
+  "crystal": "Sapphire",
+  "bracelet": "Metal",
+  "caseMaterial": "Stainless steel",
+  "caseDiameterMM": 42.0,
+  "caseThicknessMM": 12.8,
+  "movementType": "Automatic",
+  "calibre": "36-02",
+  "dialColor": "Silver",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/bcf21eb8-291c-4d93-8130-ac8b33adf4b5/Senator-Excellence-Perpetual-Calendar?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/senator/senator-excellence-perpetual-calendar-1-36-02-01-02-71",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/senator/senator-excellence-perpetual-calendar-1-36-02-01-02-71",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-36-16-05-05-01",
+  "brand": "Glashütte Original",
+  "reference": "1-36-16-05-05-01",
+  "collection": "Senator",
+  "model": "Senator Meissen “Cherry Blossom”",
+  "powerReserveHours": 100,
+  "waterResistanceMeters": 50,
+  "crystal": "Sapphire",
+  "bracelet": "Leather strap",
+  "caseMaterial": "Red gold",
+  "caseDiameterMM": 40.0,
+  "caseThicknessMM": 10.2,
+  "movementType": "Automatic",
+  "calibre": "36-16",
+  "dialColor": "White",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/9cbbe50c-ddd4-432f-8af9-86539bdc6ccd/Senator-Meissen-Cherry-Blossom?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/senator/senator-meissen-cherry-blossom-1-36-16-05-05-01",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/senator/senator-meissen-cherry-blossom-1-36-16-05-05-01",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-03-01-06-12-34",
+  "brand": "Glashütte Original",
+  "reference": "1-03-01-06-12-34",
+  "collection": "Serenade",
+  "model": "Pavonina",
+  "complications": [
+   "Date"
+  ],
+  "waterResistanceMeters": 50,
+  "crystal": "Sapphire",
+  "bracelet": "Leather strap",
+  "caseMaterial": "Stainless steel",
+  "caseDiameterMM": 31.0,
+  "caseThicknessMM": 7.5,
+  "movementType": "Quartz",
+  "calibre": "03-01",
+  "dialColor": "Ruthenium",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/70cd99a8-f037-404b-b47b-a297c751c1d6/Pavonina?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/serenade/pavonina-1-03-01-06-12-34",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/serenade/pavonina-1-03-01-06-12-34",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-39-22-02-02-70",
+  "brand": "Glashütte Original",
+  "reference": "1-39-22-02-02-70",
+  "collection": "Serenade",
+  "complications": [
+   "Date"
+  ],
+  "powerReserveHours": 40,
+  "waterResistanceMeters": 50,
+  "crystal": "Sapphire",
+  "bracelet": "Metal",
+  "caseMaterial": "Stainless steel",
+  "caseDiameterMM": 36.0,
+  "caseThicknessMM": 10.2,
+  "movementType": "Automatic",
+  "calibre": "39-22",
+  "dialColor": "Silver",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/3f4d1426-c9bd-4b61-beef-a8473e1a956c/Lady-Serenade?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/serenade/serenade-1-39-22-02-02-70",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/serenade/serenade-1-39-22-02-02-70",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-39-22-02-22-70",
+  "brand": "Glashütte Original",
+  "reference": "1-39-22-02-22-70",
+  "collection": "Serenade",
+  "complications": [
+   "Date"
+  ],
+  "powerReserveHours": 40,
+  "waterResistanceMeters": 50,
+  "crystal": "Sapphire",
+  "bracelet": "Metal",
+  "caseMaterial": "Stainless steel",
+  "caseDiameterMM": 36.0,
+  "caseThicknessMM": 10.2,
+  "movementType": "Automatic",
+  "calibre": "39-22",
+  "dialColor": "Silver",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/52fa88f2-08b2-4368-b5bc-b5e6652ab076/Serenade?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/serenade/serenade-1-39-22-02-22-70",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/serenade/serenade-1-39-22-02-22-70",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-39-22-08-02-70",
+  "brand": "Glashütte Original",
+  "reference": "1-39-22-08-02-70",
+  "collection": "Serenade",
+  "complications": [
+   "Date"
+  ],
+  "powerReserveHours": 40,
+  "waterResistanceMeters": 50,
+  "crystal": "Sapphire",
+  "bracelet": "Metal",
+  "caseMaterial": "Stainless steel",
+  "caseDiameterMM": 36.0,
+  "caseThicknessMM": 10.2,
+  "movementType": "Automatic",
+  "calibre": "39-22",
+  "dialColor": "Silver",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/60c08015-8c9d-49e4-a7f1-062878f06bf3/1-39-22-08-02-34_Lady_Serenade_steel_mop_MB?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/serenade/serenade-1-39-22-08-02-70",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/serenade/serenade-1-39-22-08-02-70",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-39-22-08-22-70",
+  "brand": "Glashütte Original",
+  "reference": "1-39-22-08-22-70",
+  "collection": "Serenade",
+  "complications": [
+   "Date"
+  ],
+  "powerReserveHours": 40,
+  "waterResistanceMeters": 50,
+  "crystal": "Sapphire",
+  "bracelet": "Metal",
+  "caseMaterial": "Stainless steel",
+  "caseDiameterMM": 36.0,
+  "caseThicknessMM": 10.2,
+  "movementType": "Automatic",
+  "calibre": "39-22",
+  "dialColor": "White",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/61710fce-eaf9-4ee4-bd76-29e05f76d93f/1-39-22-08-22-34_steel_perl_diamond_MB?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/serenade/serenade-1-39-22-08-22-70",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/serenade/serenade-1-39-22-08-22-70",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-39-22-09-01-04",
+  "brand": "Glashütte Original",
+  "reference": "1-39-22-09-01-04",
+  "collection": "Serenade",
+  "complications": [
+   "Date"
+  ],
+  "powerReserveHours": 40,
+  "waterResistanceMeters": 50,
+  "crystal": "Sapphire",
+  "bracelet": "Leather strap",
+  "caseMaterial": "Rose gold",
+  "caseDiameterMM": 36.0,
+  "caseThicknessMM": 10.2,
+  "movementType": "Automatic",
+  "calibre": "39-22",
+  "dialColor": "Silver",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/d7c35f3e-96ca-480d-aff7-0842fd18d9b2/Serenade?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/serenade/serenade-1-39-22-09-01-04",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/serenade/serenade-1-39-22-09-01-04",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-39-22-09-06-70",
+  "brand": "Glashütte Original",
+  "reference": "1-39-22-09-06-70",
+  "collection": "Serenade",
+  "complications": [
+   "Date"
+  ],
+  "powerReserveHours": 40,
+  "waterResistanceMeters": 50,
+  "crystal": "Sapphire",
+  "bracelet": "Metal",
+  "caseMaterial": "Stainless steel/rose gold",
+  "caseDiameterMM": 36.0,
+  "caseThicknessMM": 10.2,
+  "movementType": "Automatic",
+  "calibre": "39-22",
+  "dialColor": "Silver",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/78a6f5a2-91a1-4963-bc00-4a112a81ee64/Serenade?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/serenade/serenade-1-39-22-09-06-70",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/serenade/serenade-1-39-22-09-06-70",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-39-22-09-16-70",
+  "brand": "Glashütte Original",
+  "reference": "1-39-22-09-16-70",
+  "collection": "Serenade",
+  "complications": [
+   "Date"
+  ],
+  "powerReserveHours": 40,
+  "waterResistanceMeters": 50,
+  "crystal": "Sapphire",
+  "bracelet": "Metal",
+  "caseMaterial": "Stainless steel/rose gold",
+  "caseDiameterMM": 36.0,
+  "caseThicknessMM": 10.2,
+  "movementType": "Automatic",
+  "calibre": "39-22",
+  "dialColor": "Silver",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/bb9330eb-8141-4987-bb33-e8cbd668c180/Serenade?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/serenade/serenade-1-39-22-09-16-70",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/serenade/serenade-1-39-22-09-16-70",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-39-22-11-02-70",
+  "brand": "Glashütte Original",
+  "reference": "1-39-22-11-02-70",
+  "collection": "Serenade",
+  "complications": [
+   "Date"
+  ],
+  "powerReserveHours": 40,
+  "waterResistanceMeters": 50,
+  "crystal": "Sapphire",
+  "bracelet": "Metal",
+  "caseMaterial": "Stainless steel",
+  "caseDiameterMM": 36.0,
+  "caseThicknessMM": 10.2,
+  "movementType": "Automatic",
+  "calibre": "39-22",
+  "dialColor": "Blue",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/c0700432-d57d-42fd-9bcb-04e81564f030/1-39-22-11-02-70_Lady-Serenade_ST_ZB_Perlblau_MB_front?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/serenade/serenade-1-39-22-11-02-70",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/serenade/serenade-1-39-22-11-02-70",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-39-22-12-02-70",
+  "brand": "Glashütte Original",
+  "reference": "1-39-22-12-02-70",
+  "collection": "Serenade",
+  "complications": [
+   "Date"
+  ],
+  "powerReserveHours": 40,
+  "waterResistanceMeters": 50,
+  "crystal": "Sapphire",
+  "bracelet": "Metal",
+  "caseMaterial": "Stainless steel",
+  "caseDiameterMM": 36.0,
+  "caseThicknessMM": 10.2,
+  "movementType": "Automatic",
+  "calibre": "39-22",
+  "dialColor": "White",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/310d623c-d8b1-4b03-a7ac-7f5b25d22170/1-39-22-12-02-70_ST_ZB_MoP_MB_fr?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/serenade/serenade-1-39-22-12-02-70",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/serenade/serenade-1-39-22-12-02-70",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-39-22-12-11-04",
+  "brand": "Glashütte Original",
+  "reference": "1-39-22-12-11-04",
+  "collection": "Serenade",
+  "complications": [
+   "Date"
+  ],
+  "powerReserveHours": 40,
+  "waterResistanceMeters": 50,
+  "crystal": "Sapphire",
+  "bracelet": "Leather strap",
+  "caseMaterial": "Rose gold",
+  "caseDiameterMM": 36.0,
+  "caseThicknessMM": 10.2,
+  "movementType": "Automatic",
+  "calibre": "39-22",
+  "dialColor": "White",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/99c858f6-3bdd-49aa-952a-399318cfc599/Serenade?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/serenade/serenade-1-39-22-12-11-04",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/serenade/serenade-1-39-22-12-11-04",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-39-22-12-22-04",
+  "brand": "Glashütte Original",
+  "reference": "1-39-22-12-22-04",
+  "collection": "Serenade",
+  "complications": [
+   "Date"
+  ],
+  "powerReserveHours": 40,
+  "waterResistanceMeters": 50,
+  "crystal": "Sapphire",
+  "bracelet": "Leather strap",
+  "caseMaterial": "Stainless steel",
+  "caseDiameterMM": 36.0,
+  "caseThicknessMM": 10.2,
+  "movementType": "Automatic",
+  "calibre": "39-22",
+  "dialColor": "White",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/38c35840-7789-4426-87b1-f4960c9f8cd6/Serenade?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/serenade/serenade-1-39-22-12-22-04",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/serenade/serenade-1-39-22-12-22-04",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-39-22-18-01-04",
+  "brand": "Glashütte Original",
+  "reference": "1-39-22-18-01-04",
+  "collection": "Serenade",
+  "complications": [
+   "Date"
+  ],
+  "powerReserveHours": 40,
+  "waterResistanceMeters": 50,
+  "crystal": "Sapphire",
+  "bracelet": "Leather strap",
+  "caseMaterial": "Rose gold",
+  "caseDiameterMM": 36.0,
+  "caseThicknessMM": 10.2,
+  "movementType": "Automatic",
+  "calibre": "39-22",
+  "dialColor": "Black",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/17c9cfa1-08b1-4a64-bf40-1a97e14d61d0/Serenade?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/serenade/serenade-1-39-22-18-01-04",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/serenade/serenade-1-39-22-18-01-04",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-39-22-18-11-04",
+  "brand": "Glashütte Original",
+  "reference": "1-39-22-18-11-04",
+  "collection": "Serenade",
+  "complications": [
+   "Date"
+  ],
+  "powerReserveHours": 40,
+  "waterResistanceMeters": 50,
+  "crystal": "Sapphire",
+  "bracelet": "Leather strap",
+  "caseMaterial": "Rose gold",
+  "caseDiameterMM": 36.0,
+  "caseThicknessMM": 10.2,
+  "movementType": "Automatic",
+  "calibre": "39-22",
+  "dialColor": "Black",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/5fffd63c-4120-48fe-a62e-3b05d67ebf8b/Serenade?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/serenade/serenade-1-39-22-18-11-04",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/serenade/serenade-1-39-22-18-11-04",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-39-22-20-02-70",
+  "brand": "Glashütte Original",
+  "reference": "1-39-22-20-02-70",
+  "collection": "Serenade",
+  "complications": [
+   "Date"
+  ],
+  "powerReserveHours": 40,
+  "waterResistanceMeters": 50,
+  "crystal": "Sapphire",
+  "bracelet": "Metal",
+  "caseMaterial": "Stainless steel",
+  "caseDiameterMM": 36.0,
+  "caseThicknessMM": 10.2,
+  "movementType": "Automatic",
+  "calibre": "39-22",
+  "dialColor": "Black",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/c04329f0-23be-4bed-b4a3-5f366292f303/Serenade?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/serenade/serenade-1-39-22-20-02-70",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/serenade/serenade-1-39-22-20-02-70",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-39-11-06-60-33",
+  "brand": "Glashütte Original",
+  "reference": "1-39-11-06-60-33",
+  "collection": "Spezialist",
+  "model": "SeaQ",
+  "complications": [
+   "Date"
+  ],
+  "powerReserveHours": 40,
+  "waterResistanceMeters": 200,
+  "crystal": "Sapphire",
+  "bracelet": "Rubber strap",
+  "caseMaterial": "Stainless steel",
+  "caseDiameterMM": 39.5,
+  "caseThicknessMM": 12.15,
+  "movementType": "Automatic",
+  "calibre": "39-11",
+  "dialColor": "Black",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/debe6b7e-0440-4e41-86e7-40624245c4e8/1-39-11-06-80-33__SeaQ_schw_KB_RGB_17cm?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/spezialist/seaq-1-39-11-06-60-33",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/spezialist/seaq-1-39-11-06-60-33",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-39-11-06-60-34",
+  "brand": "Glashütte Original",
+  "reference": "1-39-11-06-60-34",
+  "collection": "Spezialist",
+  "model": "SeaQ",
+  "complications": [
+   "Date"
+  ],
+  "powerReserveHours": 40,
+  "waterResistanceMeters": 200,
+  "crystal": "Sapphire",
+  "bracelet": "Textile strap",
+  "caseMaterial": "Stainless steel",
+  "caseDiameterMM": 39.5,
+  "caseThicknessMM": 12.15,
+  "movementType": "Automatic",
+  "calibre": "39-11",
+  "dialColor": "Black",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/563327eb-7d83-49e0-bb91-167f771d1e01/SeaQ?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/spezialist/seaq-1-39-11-06-60-34",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/spezialist/seaq-1-39-11-06-60-34",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-39-11-06-60-35",
+  "brand": "Glashütte Original",
+  "reference": "1-39-11-06-60-35",
+  "collection": "Spezialist",
+  "model": "SeaQ",
+  "complications": [
+   "Date"
+  ],
+  "powerReserveHours": 40,
+  "waterResistanceMeters": 200,
+  "crystal": "Sapphire",
+  "bracelet": "Textile strap",
+  "caseMaterial": "Stainless steel",
+  "caseDiameterMM": 39.5,
+  "caseThicknessMM": 12.15,
+  "movementType": "Automatic",
+  "calibre": "39-11",
+  "dialColor": "Black",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/329ae193-f1cb-4d54-9f66-4ecff165a761/SeaQ?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/spezialist/seaq-1-39-11-06-60-35",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/spezialist/seaq-1-39-11-06-60-35",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-39-11-06-60-70",
+  "brand": "Glashütte Original",
+  "reference": "1-39-11-06-60-70",
+  "collection": "Spezialist",
+  "model": "SeaQ",
+  "complications": [
+   "Date"
+  ],
+  "powerReserveHours": 40,
+  "waterResistanceMeters": 200,
+  "crystal": "Sapphire",
+  "bracelet": "Metal",
+  "caseMaterial": "Stainless steel",
+  "caseDiameterMM": 39.5,
+  "caseThicknessMM": 12.15,
+  "movementType": "Automatic",
+  "calibre": "39-11",
+  "dialColor": "Black",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/bad87075-bd3d-4995-a1ac-37e270ca15e5/SeaQ?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/spezialist/seaq-1-39-11-06-60-70",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/spezialist/seaq-1-39-11-06-60-70",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-39-11-09-61-33",
+  "brand": "Glashütte Original",
+  "reference": "1-39-11-09-61-33",
+  "collection": "Spezialist",
+  "model": "SeaQ",
+  "complications": [
+   "Date"
+  ],
+  "powerReserveHours": 40,
+  "waterResistanceMeters": 200,
+  "crystal": "Sapphire",
+  "bracelet": "Rubber strap",
+  "caseMaterial": "Stainless steel",
+  "caseDiameterMM": 39.5,
+  "caseThicknessMM": 12.15,
+  "movementType": "Automatic",
+  "calibre": "39-11",
+  "dialColor": "Blue",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/fc476824-31eb-406a-ab3c-5f484af3649d/SeaQ?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/spezialist/seaq-1-39-11-09-61-33",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/spezialist/seaq-1-39-11-09-61-33",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-39-11-09-61-34",
+  "brand": "Glashütte Original",
+  "reference": "1-39-11-09-61-34",
+  "collection": "Spezialist",
+  "model": "SeaQ",
+  "complications": [
+   "Date"
+  ],
+  "powerReserveHours": 40,
+  "waterResistanceMeters": 200,
+  "crystal": "Sapphire",
+  "bracelet": "Textile strap",
+  "caseMaterial": "Stainless steel",
+  "caseDiameterMM": 39.5,
+  "caseThicknessMM": 12.15,
+  "movementType": "Automatic",
+  "calibre": "39-11",
+  "dialColor": "Blue",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/8b812e3d-45f2-4b2a-ac6e-e557bf211887/SeaQ?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/spezialist/seaq-1-39-11-09-61-34",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/spezialist/seaq-1-39-11-09-61-34",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-39-11-09-61-70",
+  "brand": "Glashütte Original",
+  "reference": "1-39-11-09-61-70",
+  "collection": "Spezialist",
+  "model": "SeaQ",
+  "complications": [
+   "Date"
+  ],
+  "powerReserveHours": 40,
+  "waterResistanceMeters": 200,
+  "crystal": "Sapphire",
+  "bracelet": "Metal",
+  "caseMaterial": "Stainless steel",
+  "caseDiameterMM": 39.5,
+  "caseThicknessMM": 12.15,
+  "movementType": "Automatic",
+  "calibre": "39-11",
+  "dialColor": "Blue",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/71b7069f-d0c4-4e1a-8701-6fc4406e7047/SeaQ?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/spezialist/seaq-1-39-11-09-61-70",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/spezialist/seaq-1-39-11-09-61-70",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-39-11-09-62-34",
+  "brand": "Glashütte Original",
+  "reference": "1-39-11-09-62-34",
+  "collection": "Spezialist",
+  "model": "SeaQ",
+  "complications": [
+   "Date"
+  ],
+  "powerReserveHours": 40,
+  "waterResistanceMeters": 200,
+  "crystal": "Sapphire",
+  "bracelet": "Textile strap",
+  "caseMaterial": "Stainless steel",
+  "caseDiameterMM": 39.5,
+  "caseThicknessMM": 12.15,
+  "movementType": "Automatic",
+  "calibre": "39-11",
+  "dialColor": "Blue",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/d6e66bd4-ed23-4dec-8d59-2f60c426ccfb/SeaQ?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/spezialist/seaq-1-39-11-09-62-34",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/spezialist/seaq-1-39-11-09-62-34",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-39-11-09-62-70",
+  "brand": "Glashütte Original",
+  "reference": "1-39-11-09-62-70",
+  "collection": "Spezialist",
+  "model": "SeaQ",
+  "complications": [
+   "Date"
+  ],
+  "powerReserveHours": 40,
+  "waterResistanceMeters": 200,
+  "crystal": "Sapphire",
+  "bracelet": "Metal",
+  "caseMaterial": "Stainless steel",
+  "caseDiameterMM": 39.5,
+  "caseThicknessMM": 12.15,
+  "movementType": "Automatic",
+  "calibre": "39-11",
+  "dialColor": "Blue",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/2ccabe58-9b5b-4cb9-8d7a-05654298b628/SeaQ?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/spezialist/seaq-1-39-11-09-62-70",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/spezialist/seaq-1-39-11-09-62-70",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-39-11-10-70-33",
+  "brand": "Glashütte Original",
+  "reference": "1-39-11-10-70-33",
+  "collection": "Spezialist",
+  "model": "SeaQ",
+  "complications": [
+   "Date"
+  ],
+  "powerReserveHours": 40,
+  "waterResistanceMeters": 200,
+  "crystal": "Sapphire",
+  "bracelet": "Rubber strap",
+  "caseMaterial": "Stainless steel/yellow gold",
+  "caseDiameterMM": 39.5,
+  "caseThicknessMM": 12.15,
+  "movementType": "Automatic",
+  "calibre": "39-11",
+  "dialColor": "Blue",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/0092e9b4-3836-4e8d-a9e6-f40efa6f03e6/SeaQ?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/spezialist/seaq-1-39-11-10-70-33",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/spezialist/seaq-1-39-11-10-70-33",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-39-11-10-70-34",
+  "brand": "Glashütte Original",
+  "reference": "1-39-11-10-70-34",
+  "collection": "Spezialist",
+  "model": "SeaQ",
+  "complications": [
+   "Date"
+  ],
+  "powerReserveHours": 40,
+  "waterResistanceMeters": 200,
+  "crystal": "Sapphire",
+  "bracelet": "Textile strap",
+  "caseMaterial": "Stainless steel/yellow gold",
+  "caseDiameterMM": 39.5,
+  "caseThicknessMM": 12.15,
+  "movementType": "Automatic",
+  "calibre": "39-11",
+  "dialColor": "Blue",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/5cf61dbe-1877-4c1a-b0c1-568fe15cb043/SeaQ?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/spezialist/seaq-1-39-11-10-70-34",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/spezialist/seaq-1-39-11-10-70-34",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-39-11-13-63-33",
+  "brand": "Glashütte Original",
+  "reference": "1-39-11-13-63-33",
+  "collection": "Spezialist",
+  "model": "SeaQ",
+  "complications": [
+   "Date"
+  ],
+  "powerReserveHours": 40,
+  "waterResistanceMeters": 200,
+  "crystal": "Sapphire",
+  "bracelet": "Rubber strap",
+  "caseMaterial": "Stainless steel",
+  "caseDiameterMM": 39.5,
+  "caseThicknessMM": 12.15,
+  "movementType": "Automatic",
+  "calibre": "39-11",
+  "dialColor": "Green",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/a7a12a72-e927-45f1-92f4-e25b897a5c20/SeaQ?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/spezialist/seaq-1-39-11-13-63-33",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/spezialist/seaq-1-39-11-13-63-33",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-39-11-13-63-34",
+  "brand": "Glashütte Original",
+  "reference": "1-39-11-13-63-34",
+  "collection": "Spezialist",
+  "model": "SeaQ",
+  "complications": [
+   "Date"
+  ],
+  "powerReserveHours": 40,
+  "waterResistanceMeters": 200,
+  "crystal": "Sapphire",
+  "bracelet": "Textile strap",
+  "caseMaterial": "Stainless steel",
+  "caseDiameterMM": 39.5,
+  "caseThicknessMM": 12.15,
+  "movementType": "Automatic",
+  "calibre": "39-11",
+  "dialColor": "Green",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/ac406b08-2c17-417e-9d6e-12521a311767/SeaQ?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/spezialist/seaq-1-39-11-13-63-34",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/spezialist/seaq-1-39-11-13-63-34",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-39-11-13-63-37",
+  "brand": "Glashütte Original",
+  "reference": "1-39-11-13-63-37",
+  "collection": "Spezialist",
+  "model": "SeaQ",
+  "complications": [
+   "Date"
+  ],
+  "powerReserveHours": 40,
+  "waterResistanceMeters": 200,
+  "crystal": "Sapphire",
+  "bracelet": "Rubber strap",
+  "caseMaterial": "Stainless steel",
+  "caseDiameterMM": 39.5,
+  "caseThicknessMM": 12.15,
+  "movementType": "Automatic",
+  "calibre": "39-11",
+  "dialColor": "Green",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/e26d7d1d-d147-492a-8b65-338f552aacee/SeaQ?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/spezialist/seaq-1-39-11-13-63-37",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/spezialist/seaq-1-39-11-13-63-37",
+  "lastVerifiedAt": "2026-12-19"
+ },
+ {
+  "id": "glashutte-original-1-39-11-13-63-70",
+  "brand": "Glashütte Original",
+  "reference": "1-39-11-13-63-70",
+  "collection": "Spezialist",
+  "model": "SeaQ",
+  "complications": [
+   "Date"
+  ],
+  "powerReserveHours": 40,
+  "waterResistanceMeters": 200,
+  "crystal": "Sapphire",
+  "bracelet": "Metal",
+  "caseMaterial": "Stainless steel",
+  "caseDiameterMM": 39.5,
+  "caseThicknessMM": 12.15,
+  "movementType": "Automatic",
+  "calibre": "39-11",
+  "dialColor": "Green",
+  "images": [
+   {
+    "url": "https://media.glashuette-original.de/transform/059e7ad3-75f4-4b33-98dc-11d263d30887/SeaQ?io=transform:fill,width:1920,height:1920",
+    "sourceURL": "https://www.glashuette-original.com/en/watches/spezialist/seaq-1-39-11-13-63-70",
+    "sourceName": "Glashütte Original",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "origin": "crawl",
+  "sourceName": "Glashütte Original",
+  "sourceURL": "https://www.glashuette-original.com/en/watches/spezialist/seaq-1-39-11-13-63-70",
+  "lastVerifiedAt": "2026-12-19"
  }
 ]
