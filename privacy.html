@@ -19,7 +19,7 @@
 </header>
 
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated: 7 December 2026</p>
+<p class="updated">Last updated: 27 December 2026</p>
 <p class="lede">Rotorfolio is an app for keeping a private record of a watch collection. It was built so that this policy could be short.</p>
 
 <h2>The short version</h2>
@@ -40,14 +40,22 @@
 <p>So that a lost or replaced phone does not take the collection with it, Rotorfolio keeps a copy in your own iCloud account, in the app’s private iCloud database. It is on by default when the device is signed in to iCloud, and you can switch it off in Settings → Sync and backup; it stops at the next launch, and what is already on the phone stays there.</p>
 <p>The private database belongs to your Apple Account. Apple stores it under its own terms; the developer has no access to it, cannot read it, and receives nothing from it. Synced records include everything listed above, photographs included, so the collection appears on your other devices signed in to the same account. It is never shared with anyone else.</p>
 <p>If the device is not signed in to iCloud, or sync is off, nothing leaves the device.</p>
+<p>The wrist photograph for trying a watch on is never synced. See below.</p>
+</section>
+
+<h2>Trying a watch on your wrist</h2>
+<section class="card">
+<p>From version 1.8.0 you can photograph your wrist, or choose a photo of it, and see a watch on it. Finding the wrist and drawing the watch happen entirely on the device. The photo is not sent anywhere.</p>
+<p>The app keeps one such photo, for the next watch you try. It is stored on this device only, left out of iCloud sync and device backups, and cannot be read while the phone is locked. A new photo replaces it, and you can delete it at any time from the menu on the try-on screen.</p>
+<p>If you measure your wrist with a card in the picture, that photo is used for the measurement and not kept. The app remembers the width of your wrist, how it was measured and which wrist you wear a watch on, in its settings on the device.</p>
 </section>
 
 <h2>Permissions the app asks for</h2>
 <section class="card">
 <h3>Camera</h3>
-<p>Only when you choose to photograph a watch, or to read a reference number off a warranty card or caseback. Photographs are saved into the app’s own storage. Reading a reference happens entirely on the device; the image is not kept and not sent anywhere.</p>
+<p>Only when you choose to photograph a watch or your wrist, or to read a reference number off a warranty card or caseback. Photographs are saved into the app’s own storage. Reading a reference happens entirely on the device; the image is not kept and not sent anywhere.</p>
 <h3>Photo library</h3>
-<p>When you choose a picture for a watch, the system photo picker runs outside the app and hands over only the image you selected. The app cannot see the rest of your library.</p>
+<p>When you choose a picture for a watch, or one of your wrist, the system photo picker runs outside the app and hands over only the image you selected. The app cannot see the rest of your library.</p>
 <p>If you choose Save Image when sharing a card, iOS asks for permission to add photos. That permission lets the app add the one image to your library; it cannot read or change anything already there.</p>
 <h3>Notifications</h3>
 <p>Only if you set a check-in reminder for a watch you are waiting on. Reminders are scheduled locally on the device. Nothing is sent through any server, including Apple’s push service.</p>
@@ -62,7 +70,7 @@
 <h3>Catalogue update</h3>
 <p>Once a day, if the device is online, the app downloads the current reference catalogue — a public file on this website — so that references added since your version shipped can be found. The request asks for the file and nothing else.</p>
 <h3>Reference lookup</h3>
-<p>When you look up a reference that is not in the catalogue, that reference — and nothing else — is sent to <a href="https://thewatchinfo.com">The Watch Info</a> to retrieve specification data. Their handling of that request is governed by their own policy.</p>
+<p>From version 1.8.0 the app no longer does this: references are looked up in the catalogue on your device. In earlier versions, when you look up a reference that is not in the catalogue, that reference — and nothing else — is sent to <a href="https://thewatchinfo.com">The Watch Info</a> to retrieve specification data. Their handling of that request is governed by their own policy.</p>
 <h3>Manufacturer pages and images</h3>
 <p>If you paste a link from a manufacturer’s website, the app fetches that page to read the specifications from it. Where the catalogue knows the manufacturer’s own product photograph for a reference, the app loads that image from the manufacturer’s servers when the watch is shown. Those servers see an ordinary image request from your device, as a web browser would make.</p>
 <h3>Reference clock</h3>
