@@ -188,11 +188,32 @@
   "brand": "Patek Philippe",
   "collection": "Aquanaut",
   "reference": "5167A-001",
-  "complications": [],
-  "images": [],
-  "source": "remote",
-  "sourceName": "The Watch Info",
-  "sourceURL": "https://thewatchinfo.com"
+  "complications": [
+   "Date in an aperture",
+   "Sweep seconds"
+  ],
+  "images": [
+   {
+    "url": "https://patek-res.cloudinary.com/media/202472/51887",
+    "sourceURL": "https://www.patek.com/en/collection/aquanaut/5167a-001",
+    "sourceName": "Patek Philippe",
+    "type": "front"
+   }
+  ],
+  "source": "catalog",
+  "sourceName": "Patek Philippe",
+  "sourceURL": "https://www.patek.com/en/collection/aquanaut/5167a-001",
+  "crystal": "Sapphire",
+  "caseThicknessMM": 8.1,
+  "caseDiameterMM": 40.8,
+  "calibre": "26-330 S C",
+  "powerReserveHours": 35,
+  "dialColor": "Gray",
+  "caseMaterial": "Steel",
+  "movementType": "Self-winding",
+  "bracelet": "Composite material, black",
+  "origin": "crawl",
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "tudor-79030n",
@@ -157735,7 +157756,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202485-51887",
+    "url": "https://patek-res.cloudinary.com/media/202485/51887",
     "sourceURL": "https://www.patek.com/en/collection/aquanaut/5072r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -157745,7 +157766,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/aquanaut/5072r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5164g-001",
@@ -157769,7 +157790,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202477-51887",
+    "url": "https://patek-res.cloudinary.com/media/202477/51887",
     "sourceURL": "https://www.patek.com/en/collection/aquanaut/5164g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -157779,7 +157800,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/aquanaut/5164g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5164r-001",
@@ -157803,7 +157824,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202475-51887",
+    "url": "https://patek-res.cloudinary.com/media/202475/51887",
     "sourceURL": "https://www.patek.com/en/collection/aquanaut/5164r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -157813,7 +157834,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/aquanaut/5164r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5167r-001",
@@ -157835,7 +157856,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202465-51887",
+    "url": "https://patek-res.cloudinary.com/media/202465/51887",
     "sourceURL": "https://www.patek.com/en/collection/aquanaut/5167r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -157845,7 +157866,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/aquanaut/5167r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5168g-001",
@@ -157867,7 +157888,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202460-51887",
+    "url": "https://patek-res.cloudinary.com/media/202460/51887",
     "sourceURL": "https://www.patek.com/en/collection/aquanaut/5168g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -157877,7 +157898,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/aquanaut/5168g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5168g-010",
@@ -157899,7 +157920,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202459-51887",
+    "url": "https://patek-res.cloudinary.com/media/202459/51887",
     "sourceURL": "https://www.patek.com/en/collection/aquanaut/5168g-010",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -157909,7 +157930,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/aquanaut/5168g-010",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5261r-001",
@@ -157935,7 +157956,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/5757-51887",
+    "url": "https://patek-res.cloudinary.com/media/5757/51887",
     "sourceURL": "https://www.patek.com/en/collection/aquanaut/5261r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -157945,7 +157966,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/aquanaut/5261r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5267-200a-001",
@@ -157965,7 +157986,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202362-51887",
+    "url": "https://patek-res.cloudinary.com/media/202362/51887",
     "sourceURL": "https://www.patek.com/en/collection/aquanaut/5267-200a-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -157975,7 +157996,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/aquanaut/5267-200a-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5267-200a-010",
@@ -157995,7 +158016,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202358-51887",
+    "url": "https://patek-res.cloudinary.com/media/202358/51887",
     "sourceURL": "https://www.patek.com/en/collection/aquanaut/5267-200a-010",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -158005,7 +158026,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/aquanaut/5267-200a-010",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5267-200a-011",
@@ -158025,7 +158046,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202351-51887",
+    "url": "https://patek-res.cloudinary.com/media/202351/51887",
     "sourceURL": "https://www.patek.com/en/collection/aquanaut/5267-200a-011",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -158035,7 +158056,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/aquanaut/5267-200a-011",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5268-200r-010",
@@ -158056,7 +158077,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/5772-51887",
+    "url": "https://patek-res.cloudinary.com/media/5772/51887",
     "sourceURL": "https://www.patek.com/en/collection/aquanaut/5268-200r-010",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -158066,7 +158087,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/aquanaut/5268-200r-010",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5268-461g-001",
@@ -158087,7 +158108,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202341-51887",
+    "url": "https://patek-res.cloudinary.com/media/202341/51887",
     "sourceURL": "https://www.patek.com/en/collection/aquanaut/5268-461g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -158097,7 +158118,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/aquanaut/5268-461g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5269r-001",
@@ -158118,7 +158139,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202340-51887",
+    "url": "https://patek-res.cloudinary.com/media/202340/51887",
     "sourceURL": "https://www.patek.com/en/collection/aquanaut/5269r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -158128,7 +158149,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/aquanaut/5269r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5968a-001",
@@ -158152,7 +158173,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202154-51887",
+    "url": "https://patek-res.cloudinary.com/media/202154/51887",
     "sourceURL": "https://www.patek.com/en/collection/aquanaut/5968a-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -158162,7 +158183,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/aquanaut/5968a-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5968g-001",
@@ -158186,7 +158207,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202163-51887",
+    "url": "https://patek-res.cloudinary.com/media/202163/51887",
     "sourceURL": "https://www.patek.com/en/collection/aquanaut/5968g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -158196,7 +158217,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/aquanaut/5968g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5968g-010",
@@ -158220,7 +158241,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202158-51887",
+    "url": "https://patek-res.cloudinary.com/media/202158/51887",
     "sourceURL": "https://www.patek.com/en/collection/aquanaut/5968g-010",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -158230,7 +158251,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/aquanaut/5968g-010",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5968r-001",
@@ -158254,7 +158275,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/5796-51887",
+    "url": "https://patek-res.cloudinary.com/media/5796/51887",
     "sourceURL": "https://www.patek.com/en/collection/aquanaut/5968r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -158264,7 +158285,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/aquanaut/5968r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-7968-300r-001",
@@ -158288,7 +158309,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/201898-51887",
+    "url": "https://patek-res.cloudinary.com/media/201898/51887",
     "sourceURL": "https://www.patek.com/en/collection/aquanaut/7968-300r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -158298,7 +158319,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/aquanaut/7968-300r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-4997-200g-001",
@@ -158320,7 +158341,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/7336-51887",
+    "url": "https://patek-res.cloudinary.com/media/7336/51887",
     "sourceURL": "https://www.patek.com/en/collection/calatrava/4997-200g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -158330,7 +158351,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/calatrava/4997-200g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-4997-200r-001",
@@ -158351,7 +158372,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/5695-51887",
+    "url": "https://patek-res.cloudinary.com/media/5695/51887",
     "sourceURL": "https://www.patek.com/en/collection/calatrava/4997-200r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -158361,7 +158382,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/calatrava/4997-200r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5088-100p-001",
@@ -158383,7 +158404,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202479-51887",
+    "url": "https://patek-res.cloudinary.com/media/202479/51887",
     "sourceURL": "https://www.patek.com/en/collection/calatrava/5088-100p-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -158393,7 +158414,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/calatrava/5088-100p-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5226g-001",
@@ -158416,7 +158437,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202407-51887",
+    "url": "https://patek-res.cloudinary.com/media/202407/51887",
     "sourceURL": "https://www.patek.com/en/collection/calatrava/5226g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -158426,7 +158447,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/calatrava/5226g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5227g-010",
@@ -158449,7 +158470,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202401-51887",
+    "url": "https://patek-res.cloudinary.com/media/202401/51887",
     "sourceURL": "https://www.patek.com/en/collection/calatrava/5227g-010",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -158459,7 +158480,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/calatrava/5227g-010",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5227g-015",
@@ -158482,7 +158503,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/425570-51887",
+    "url": "https://patek-res.cloudinary.com/media/425570/51887",
     "sourceURL": "https://www.patek.com/en/collection/calatrava/5227g-015",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -158492,7 +158513,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/calatrava/5227g-015",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5227j-001",
@@ -158514,7 +158535,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202400-51887",
+    "url": "https://patek-res.cloudinary.com/media/202400/51887",
     "sourceURL": "https://www.patek.com/en/collection/calatrava/5227j-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -158524,7 +158545,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/calatrava/5227j-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5227r-001",
@@ -158546,7 +158567,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202393-51887",
+    "url": "https://patek-res.cloudinary.com/media/202393/51887",
     "sourceURL": "https://www.patek.com/en/collection/calatrava/5227r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -158556,7 +158577,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/calatrava/5227r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-6007g-001",
@@ -158579,7 +158600,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/5706-51887",
+    "url": "https://patek-res.cloudinary.com/media/5706/51887",
     "sourceURL": "https://www.patek.com/en/collection/calatrava/6007g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -158589,7 +158610,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/calatrava/6007g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-6007g-010",
@@ -158612,7 +158633,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/5720-51887",
+    "url": "https://patek-res.cloudinary.com/media/5720/51887",
     "sourceURL": "https://www.patek.com/en/collection/calatrava/6007g-010",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -158622,7 +158643,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/calatrava/6007g-010",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-6007g-011",
@@ -158645,7 +158666,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/5730-51887",
+    "url": "https://patek-res.cloudinary.com/media/5730/51887",
     "sourceURL": "https://www.patek.com/en/collection/calatrava/6007g-011",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -158655,7 +158676,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/calatrava/6007g-011",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-6119g-001",
@@ -158677,7 +158698,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202100-51887",
+    "url": "https://patek-res.cloudinary.com/media/202100/51887",
     "sourceURL": "https://www.patek.com/en/collection/calatrava/6119g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -158687,7 +158708,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/calatrava/6119g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-6119r-001",
@@ -158708,7 +158729,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202096-51887",
+    "url": "https://patek-res.cloudinary.com/media/202096/51887",
     "sourceURL": "https://www.patek.com/en/collection/calatrava/6119r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -158718,7 +158739,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/calatrava/6119r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-6196p-001",
@@ -158740,7 +158761,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/263290-51887",
+    "url": "https://patek-res.cloudinary.com/media/263290/51887",
     "sourceURL": "https://www.patek.com/en/collection/calatrava/6196p-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -158750,7 +158771,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/calatrava/6196p-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-7200-50g-001",
@@ -158772,7 +158793,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/430995-51887",
+    "url": "https://patek-res.cloudinary.com/media/430995/51887",
     "sourceURL": "https://www.patek.com/en/collection/calatrava/7200-50g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -158782,7 +158803,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/calatrava/7200-50g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-7200-50g-012",
@@ -158804,7 +158825,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/430983-51887",
+    "url": "https://patek-res.cloudinary.com/media/430983/51887",
     "sourceURL": "https://www.patek.com/en/collection/calatrava/7200-50g-012",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -158814,7 +158835,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/calatrava/7200-50g-012",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-7200r-001",
@@ -158835,7 +158856,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/201927-51887",
+    "url": "https://patek-res.cloudinary.com/media/201927/51887",
     "sourceURL": "https://www.patek.com/en/collection/calatrava/7200r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -158845,7 +158866,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/calatrava/7200r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-4946g-001",
@@ -158871,7 +158892,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/417005-51887",
+    "url": "https://patek-res.cloudinary.com/media/417005/51887",
     "sourceURL": "https://www.patek.com/en/collection/complications/4946g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -158881,7 +158902,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/complications/4946g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-4946r-001",
@@ -158906,7 +158927,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/262946-51887",
+    "url": "https://patek-res.cloudinary.com/media/262946/51887",
     "sourceURL": "https://www.patek.com/en/collection/complications/4946r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -158916,7 +158937,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/complications/4946r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-4947-1a-001",
@@ -158942,7 +158963,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202515-51887",
+    "url": "https://patek-res.cloudinary.com/media/202515/51887",
     "sourceURL": "https://www.patek.com/en/collection/complications/4947-1a-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -158952,7 +158973,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/complications/4947-1a-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-4948g-010",
@@ -158978,7 +158999,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202509-51887",
+    "url": "https://patek-res.cloudinary.com/media/202509/51887",
     "sourceURL": "https://www.patek.com/en/collection/complications/4948g-010",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -158988,7 +159009,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/complications/4948g-010",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-4948r-001",
@@ -159014,7 +159035,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202498-51887",
+    "url": "https://patek-res.cloudinary.com/media/202498/51887",
     "sourceURL": "https://www.patek.com/en/collection/complications/4948r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -159024,7 +159045,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/complications/4948r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5172g-001",
@@ -159049,7 +159070,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202452-51887",
+    "url": "https://patek-res.cloudinary.com/media/202452/51887",
     "sourceURL": "https://www.patek.com/en/collection/complications/5172g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -159059,7 +159080,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/complications/5172g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5172g-010",
@@ -159084,7 +159105,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202455-51887",
+    "url": "https://patek-res.cloudinary.com/media/202455/51887",
     "sourceURL": "https://www.patek.com/en/collection/complications/5172g-010",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -159094,7 +159115,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/complications/5172g-010",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5180-1r-001",
@@ -159116,7 +159137,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202430-51887",
+    "url": "https://patek-res.cloudinary.com/media/202430/51887",
     "sourceURL": "https://www.patek.com/en/collection/complications/5180-1r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -159126,7 +159147,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/complications/5180-1r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5205g-013",
@@ -159152,7 +159173,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202437-51887",
+    "url": "https://patek-res.cloudinary.com/media/202437/51887",
     "sourceURL": "https://www.patek.com/en/collection/complications/5205g-013",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -159162,7 +159183,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/complications/5205g-013",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5205r-011",
@@ -159188,7 +159209,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202435-51887",
+    "url": "https://patek-res.cloudinary.com/media/202435/51887",
     "sourceURL": "https://www.patek.com/en/collection/complications/5205r-011",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -159198,7 +159219,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/complications/5205r-011",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5212a-001",
@@ -159223,7 +159244,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202415-51887",
+    "url": "https://patek-res.cloudinary.com/media/202415/51887",
     "sourceURL": "https://www.patek.com/en/collection/complications/5212a-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -159233,7 +159254,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/complications/5212a-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5224r-001",
@@ -159257,7 +159278,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/5828-51887",
+    "url": "https://patek-res.cloudinary.com/media/5828/51887",
     "sourceURL": "https://www.patek.com/en/collection/complications/5224r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -159267,7 +159288,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/complications/5224r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5231g-001",
@@ -159289,7 +159310,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202402-51887",
+    "url": "https://patek-res.cloudinary.com/media/202402/51887",
     "sourceURL": "https://www.patek.com/en/collection/complications/5231g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -159299,7 +159320,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/complications/5231g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5235-50r-001",
@@ -159323,7 +159344,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202384-51887",
+    "url": "https://patek-res.cloudinary.com/media/202384/51887",
     "sourceURL": "https://www.patek.com/en/collection/complications/5235-50r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -159333,7 +159354,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/complications/5235-50r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5249r-001",
@@ -159357,7 +159378,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/430987-51887",
+    "url": "https://patek-res.cloudinary.com/media/430987/51887",
     "sourceURL": "https://www.patek.com/en/collection/complications/5249r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -159367,7 +159388,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/complications/5249r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5326g-001",
@@ -159394,7 +159415,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202300-51887",
+    "url": "https://patek-res.cloudinary.com/media/202300/51887",
     "sourceURL": "https://www.patek.com/en/collection/complications/5326g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -159404,7 +159425,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/complications/5326g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5328g-001",
@@ -159429,7 +159450,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/262948-51887",
+    "url": "https://patek-res.cloudinary.com/media/262948/51887",
     "sourceURL": "https://www.patek.com/en/collection/complications/5328g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -159439,7 +159460,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/complications/5328g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5330g-001",
@@ -159463,7 +159484,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202286-51887",
+    "url": "https://patek-res.cloudinary.com/media/202286/51887",
     "sourceURL": "https://www.patek.com/en/collection/complications/5330g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -159473,7 +159494,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/complications/5330g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5396g-017",
@@ -159499,7 +159520,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202266-51887",
+    "url": "https://patek-res.cloudinary.com/media/202266/51887",
     "sourceURL": "https://www.patek.com/en/collection/complications/5396g-017",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -159509,7 +159530,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/complications/5396g-017",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5396r-011",
@@ -159534,7 +159555,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202258-51887",
+    "url": "https://patek-res.cloudinary.com/media/202258/51887",
     "sourceURL": "https://www.patek.com/en/collection/complications/5396r-011",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -159544,7 +159565,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/complications/5396r-011",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5396r-016",
@@ -159569,7 +159590,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/417004-51887",
+    "url": "https://patek-res.cloudinary.com/media/417004/51887",
     "sourceURL": "https://www.patek.com/en/collection/complications/5396r-016",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -159579,7 +159600,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/complications/5396r-016",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5524g-010",
@@ -159603,7 +159624,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/263287-51887",
+    "url": "https://patek-res.cloudinary.com/media/263287/51887",
     "sourceURL": "https://www.patek.com/en/collection/complications/5524g-010",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -159613,7 +159634,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/complications/5524g-010",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5524r-001",
@@ -159637,7 +159658,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202242-51887",
+    "url": "https://patek-res.cloudinary.com/media/202242/51887",
     "sourceURL": "https://www.patek.com/en/collection/complications/5524r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -159647,7 +159668,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/complications/5524r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5905-1a-001",
@@ -159673,7 +159694,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202198-51887",
+    "url": "https://patek-res.cloudinary.com/media/202198/51887",
     "sourceURL": "https://www.patek.com/en/collection/complications/5905-1a-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -159683,7 +159704,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/complications/5905-1a-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5905r-010",
@@ -159709,7 +159730,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/5785-51887",
+    "url": "https://patek-res.cloudinary.com/media/5785/51887",
     "sourceURL": "https://www.patek.com/en/collection/complications/5905r-010",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -159719,7 +159740,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/complications/5905r-010",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5924g-001",
@@ -159746,7 +159767,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/5885-51887",
+    "url": "https://patek-res.cloudinary.com/media/5885/51887",
     "sourceURL": "https://www.patek.com/en/collection/complications/5924g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -159756,7 +159777,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/complications/5924g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5924g-010",
@@ -159783,7 +159804,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/5808-51887",
+    "url": "https://patek-res.cloudinary.com/media/5808/51887",
     "sourceURL": "https://www.patek.com/en/collection/complications/5924g-010",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -159793,7 +159814,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/complications/5924g-010",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5930p-001",
@@ -159819,7 +159840,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202177-51887",
+    "url": "https://patek-res.cloudinary.com/media/202177/51887",
     "sourceURL": "https://www.patek.com/en/collection/complications/5930p-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -159829,7 +159850,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/complications/5930p-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5935a-001",
@@ -159855,7 +159876,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/4845-51887",
+    "url": "https://patek-res.cloudinary.com/media/4845/51887",
     "sourceURL": "https://www.patek.com/en/collection/complications/5935a-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -159865,7 +159886,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/complications/5935a-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5961p-001",
@@ -159892,7 +159913,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202169-51887",
+    "url": "https://patek-res.cloudinary.com/media/202169/51887",
     "sourceURL": "https://www.patek.com/en/collection/complications/5961p-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -159902,7 +159923,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/complications/5961p-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5961r-010",
@@ -159929,7 +159950,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202164-51887",
+    "url": "https://patek-res.cloudinary.com/media/202164/51887",
     "sourceURL": "https://www.patek.com/en/collection/complications/5961r-010",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -159939,7 +159960,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/complications/5961r-010",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-7121-200g-001",
@@ -159962,7 +159983,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/201967-51887",
+    "url": "https://patek-res.cloudinary.com/media/201967/51887",
     "sourceURL": "https://www.patek.com/en/collection/complications/7121-200g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -159972,7 +159993,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/complications/7121-200g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-7129j-001",
@@ -159994,7 +160015,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/417003-51887",
+    "url": "https://patek-res.cloudinary.com/media/417003/51887",
     "sourceURL": "https://www.patek.com/en/collection/complications/7129j-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -160004,7 +160025,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/complications/7129j-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-7130g-016",
@@ -160027,7 +160048,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/201951-51887",
+    "url": "https://patek-res.cloudinary.com/media/201951/51887",
     "sourceURL": "https://www.patek.com/en/collection/complications/7130g-016",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -160037,7 +160058,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/complications/7130g-016",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-7130r-014",
@@ -160060,7 +160081,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/201953-51887",
+    "url": "https://patek-res.cloudinary.com/media/201953/51887",
     "sourceURL": "https://www.patek.com/en/collection/complications/7130r-014",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -160070,7 +160091,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/complications/7130r-014",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5821-1a-001",
@@ -160093,7 +160114,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/185659-51887",
+    "url": "https://patek-res.cloudinary.com/media/185659/51887",
     "sourceURL": "https://www.patek.com/en/collection/cubitus/5821-1a-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -160103,7 +160124,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/cubitus/5821-1a-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5821-1ar-001",
@@ -160126,7 +160147,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/185765-51887",
+    "url": "https://patek-res.cloudinary.com/media/185765/51887",
     "sourceURL": "https://www.patek.com/en/collection/cubitus/5821-1ar-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -160136,7 +160157,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/cubitus/5821-1ar-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5822p-001",
@@ -160161,7 +160182,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/185878-51887",
+    "url": "https://patek-res.cloudinary.com/media/185878/51887",
     "sourceURL": "https://www.patek.com/en/collection/cubitus/5822p-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -160171,7 +160192,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/cubitus/5822p-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5840p-001",
@@ -160196,7 +160217,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/427622-51887",
+    "url": "https://patek-res.cloudinary.com/media/427622/51887",
     "sourceURL": "https://www.patek.com/en/collection/cubitus/5840p-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -160206,7 +160227,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/cubitus/5840p-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-7128-1g-001",
@@ -160229,7 +160250,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/263293-51887",
+    "url": "https://patek-res.cloudinary.com/media/263293/51887",
     "sourceURL": "https://www.patek.com/en/collection/cubitus/7128-1g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -160239,7 +160260,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/cubitus/7128-1g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-7128-1r-001",
@@ -160262,7 +160283,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/263294-51887",
+    "url": "https://patek-res.cloudinary.com/media/263294/51887",
     "sourceURL": "https://www.patek.com/en/collection/cubitus/7128-1r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -160272,7 +160293,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/cubitus/7128-1r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-3738-100g-014",
@@ -160292,7 +160313,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/430996-51887",
+    "url": "https://patek-res.cloudinary.com/media/430996/51887",
     "sourceURL": "https://www.patek.com/en/collection/golden-ellipse/3738-100g-014",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -160302,7 +160323,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/golden-ellipse/3738-100g-014",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5738-1r-001",
@@ -160322,7 +160343,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202220-51887",
+    "url": "https://patek-res.cloudinary.com/media/202220/51887",
     "sourceURL": "https://www.patek.com/en/collection/golden-ellipse/5738-1r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -160332,7 +160353,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/golden-ellipse/5738-1r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5738-51g-001",
@@ -160351,7 +160372,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/7315-51887",
+    "url": "https://patek-res.cloudinary.com/media/7315/51887",
     "sourceURL": "https://www.patek.com/en/collection/golden-ellipse/5738-51g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -160361,7 +160382,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/golden-ellipse/5738-51g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5738g-001",
@@ -160381,7 +160402,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/430993-51887",
+    "url": "https://patek-res.cloudinary.com/media/430993/51887",
     "sourceURL": "https://www.patek.com/en/collection/golden-ellipse/5738g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -160391,7 +160412,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/golden-ellipse/5738g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5738p-001",
@@ -160411,7 +160432,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202206-51887",
+    "url": "https://patek-res.cloudinary.com/media/202206/51887",
     "sourceURL": "https://www.patek.com/en/collection/golden-ellipse/5738p-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -160421,7 +160442,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/golden-ellipse/5738p-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5738r-001",
@@ -160441,7 +160462,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202202-51887",
+    "url": "https://patek-res.cloudinary.com/media/202202/51887",
     "sourceURL": "https://www.patek.com/en/collection/golden-ellipse/5738r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -160451,7 +160472,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/golden-ellipse/5738r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-4962-200r-010",
@@ -160467,7 +160488,7 @@
   "waterResistanceMeters": 30,
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/321168-51887",
+    "url": "https://patek-res.cloudinary.com/media/321168/51887",
     "sourceURL": "https://www.patek.com/en/collection/gondolo/4962-200r-010",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -160477,7 +160498,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/gondolo/4962-200r-010",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-7041r-001",
@@ -160498,7 +160519,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202056-51887",
+    "url": "https://patek-res.cloudinary.com/media/202056/51887",
     "sourceURL": "https://www.patek.com/en/collection/gondolo/7041r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -160508,7 +160529,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/gondolo/7041r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-7042-100g-010",
@@ -160526,7 +160547,7 @@
   "waterResistanceMeters": 30,
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202057-51887",
+    "url": "https://patek-res.cloudinary.com/media/202057/51887",
     "sourceURL": "https://www.patek.com/en/collection/gondolo/7042-100g-010",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -160536,7 +160557,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/gondolo/7042-100g-010",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-7042-100r-010",
@@ -160553,7 +160574,7 @@
   "waterResistanceMeters": 30,
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/7240-51887",
+    "url": "https://patek-res.cloudinary.com/media/7240/51887",
     "sourceURL": "https://www.patek.com/en/collection/gondolo/7042-100r-010",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -160563,7 +160584,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/gondolo/7042-100r-010",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-27000m-001",
@@ -160587,7 +160608,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/310009-51887",
+    "url": "https://patek-res.cloudinary.com/media/310009/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/27000m-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -160597,7 +160618,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/27000m-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5160-500r-001",
@@ -160622,7 +160643,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202489-51887",
+    "url": "https://patek-res.cloudinary.com/media/202489/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/5160-500r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -160632,7 +160653,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/5160-500r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5178g-012",
@@ -160654,7 +160675,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/6178-51887",
+    "url": "https://patek-res.cloudinary.com/media/6178/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/5178g-012",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -160664,7 +160685,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/5178g-012",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5204g-001",
@@ -160692,7 +160713,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/4779-51887",
+    "url": "https://patek-res.cloudinary.com/media/4779/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/5204g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -160702,7 +160723,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/5204g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5204g-010",
@@ -160730,7 +160751,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/430985-51887",
+    "url": "https://patek-res.cloudinary.com/media/430985/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/5204g-010",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -160740,7 +160761,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/5204g-010",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5236p-001",
@@ -160765,7 +160786,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202386-51887",
+    "url": "https://patek-res.cloudinary.com/media/202386/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/5236p-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -160775,7 +160796,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/5236p-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5236p-010",
@@ -160800,7 +160821,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202387-51887",
+    "url": "https://patek-res.cloudinary.com/media/202387/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/5236p-010",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -160810,7 +160831,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/5236p-010",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5236p-011",
@@ -160835,7 +160856,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/430986-51887",
+    "url": "https://patek-res.cloudinary.com/media/430986/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/5236p-011",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -160845,7 +160866,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/5236p-011",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5260-1455r-001",
@@ -160865,7 +160886,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202376-51887",
+    "url": "https://patek-res.cloudinary.com/media/202376/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/5260-1455r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -160875,7 +160896,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/5260-1455r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5260-355r-001",
@@ -160895,7 +160916,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202370-51887",
+    "url": "https://patek-res.cloudinary.com/media/202370/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/5260-355r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -160905,7 +160926,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/5260-355r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5270-1r-001",
@@ -160934,7 +160955,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202334-51887",
+    "url": "https://patek-res.cloudinary.com/media/202334/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/5270-1r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -160944,7 +160965,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/5270-1r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5270j-001",
@@ -160972,7 +160993,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202335-51887",
+    "url": "https://patek-res.cloudinary.com/media/202335/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/5270j-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -160982,7 +161003,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/5270j-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5270p-014",
@@ -161011,7 +161032,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202327-51887",
+    "url": "https://patek-res.cloudinary.com/media/202327/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/5270p-014",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -161021,7 +161042,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/5270p-014",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5270p-015",
@@ -161050,7 +161071,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/430988-51887",
+    "url": "https://patek-res.cloudinary.com/media/430988/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/5270p-015",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -161060,7 +161081,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/5270p-015",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5270p-016",
@@ -161089,7 +161110,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/430989-51887",
+    "url": "https://patek-res.cloudinary.com/media/430989/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/5270p-016",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -161099,7 +161120,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/5270p-016",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5270p-017",
@@ -161128,7 +161149,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/430990-51887",
+    "url": "https://patek-res.cloudinary.com/media/430990/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/5270p-017",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -161138,7 +161159,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/5270p-017",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5271-11p-010",
@@ -161167,7 +161188,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/5105-51887",
+    "url": "https://patek-res.cloudinary.com/media/5105/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/5271-11p-010",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -161177,7 +161198,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/5271-11p-010",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5271-12p-010",
@@ -161206,7 +161227,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/5119-51887",
+    "url": "https://patek-res.cloudinary.com/media/5119/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/5271-12p-010",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -161216,7 +161237,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/5271-12p-010",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5271p-010",
@@ -161245,7 +161266,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202321-51887",
+    "url": "https://patek-res.cloudinary.com/media/202321/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/5271p-010",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -161255,7 +161276,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/5271p-010",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5303r-001",
@@ -161278,7 +161299,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202308-51887",
+    "url": "https://patek-res.cloudinary.com/media/202308/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/5303r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -161288,7 +161309,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/5303r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5304-301r-001",
@@ -161313,7 +161334,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202313-51887",
+    "url": "https://patek-res.cloudinary.com/media/202313/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/5304-301r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -161323,7 +161344,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/5304-301r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5308g-001",
@@ -161350,7 +161371,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/262947-51887",
+    "url": "https://patek-res.cloudinary.com/media/262947/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/5308g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -161360,7 +161381,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/5308g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5316-50p-001",
@@ -161386,7 +161407,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/6222-51887",
+    "url": "https://patek-res.cloudinary.com/media/6222/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/5316-50p-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -161396,7 +161417,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/5316-50p-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5320g-011",
@@ -161422,7 +161443,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202297-51887",
+    "url": "https://patek-res.cloudinary.com/media/202297/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/5320g-011",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -161432,7 +161453,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/5320g-011",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5322g-001",
@@ -161459,7 +161480,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/430991-51887",
+    "url": "https://patek-res.cloudinary.com/media/430991/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/5322g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -161469,7 +161490,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/5322g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5322g-010",
@@ -161496,7 +161517,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/430992-51887",
+    "url": "https://patek-res.cloudinary.com/media/430992/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/5322g-010",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -161506,7 +161527,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/5322g-010",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5327g-001",
@@ -161530,7 +161551,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202285-51887",
+    "url": "https://patek-res.cloudinary.com/media/202285/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/5327g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -161540,7 +161561,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/5327g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5327r-001",
@@ -161563,7 +161584,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/7005-51887",
+    "url": "https://patek-res.cloudinary.com/media/7005/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/5327r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -161573,7 +161594,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/5327r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5370r-001",
@@ -161597,7 +161618,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/263286-51887",
+    "url": "https://patek-res.cloudinary.com/media/263286/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/5370r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -161607,7 +161628,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/5370r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5373p-001",
@@ -161635,7 +161656,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/4793-51887",
+    "url": "https://patek-res.cloudinary.com/media/4793/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/5373p-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -161645,7 +161666,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/5373p-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5374-300p-001",
@@ -161669,7 +161690,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202279-51887",
+    "url": "https://patek-res.cloudinary.com/media/202279/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/5374-300p-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -161679,7 +161700,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/5374-300p-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5374-400p-001",
@@ -161703,7 +161724,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/430984-51887",
+    "url": "https://patek-res.cloudinary.com/media/430984/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/5374-400p-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -161713,7 +161734,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/5374-400p-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5374g-001",
@@ -161737,7 +161758,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202268-51887",
+    "url": "https://patek-res.cloudinary.com/media/202268/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/5374g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -161747,7 +161768,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/5374g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5470p-001",
@@ -161773,7 +161794,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202270-51887",
+    "url": "https://patek-res.cloudinary.com/media/202270/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/5470p-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -161783,7 +161804,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/5470p-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5531g-001",
@@ -161806,7 +161827,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/5938-51887",
+    "url": "https://patek-res.cloudinary.com/media/5938/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/5531g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -161816,7 +161837,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/5531g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-6002r-001",
@@ -161849,7 +161870,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/7308-51887",
+    "url": "https://patek-res.cloudinary.com/media/7308/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/6002r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -161859,7 +161880,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/6002r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-6102p-001",
@@ -161888,7 +161909,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202099-51887",
+    "url": "https://patek-res.cloudinary.com/media/202099/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/6102p-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -161898,7 +161919,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/6102p-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-6102r-001",
@@ -161927,7 +161948,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/7244-51887",
+    "url": "https://patek-res.cloudinary.com/media/7244/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/6102r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -161937,7 +161958,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/6102r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-6104-11p-010",
@@ -161966,7 +161987,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/376589-51887",
+    "url": "https://patek-res.cloudinary.com/media/376589/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/6104-11p-010",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -161976,7 +161997,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/6104-11p-010",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-6104-12p-010",
@@ -162005,7 +162026,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/376596-51887",
+    "url": "https://patek-res.cloudinary.com/media/376596/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/6104-12p-010",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -162015,7 +162036,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/6104-12p-010",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-6104-13p-010",
@@ -162044,7 +162065,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/376602-51887",
+    "url": "https://patek-res.cloudinary.com/media/376602/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/6104-13p-010",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -162054,7 +162075,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/6104-13p-010",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-6104p-010",
@@ -162083,7 +162104,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/376582-51887",
+    "url": "https://patek-res.cloudinary.com/media/376582/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/6104p-010",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -162093,7 +162114,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/6104p-010",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-6104r-001",
@@ -162122,7 +162143,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/5367-51887",
+    "url": "https://patek-res.cloudinary.com/media/5367/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/6104r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -162132,7 +162153,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/6104r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-6105g-001",
@@ -162162,7 +162183,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/425541-51887",
+    "url": "https://patek-res.cloudinary.com/media/425541/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/6105g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -162172,7 +162193,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/6105g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-6159g-001",
@@ -162197,7 +162218,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/263289-51887",
+    "url": "https://patek-res.cloudinary.com/media/263289/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/6159g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -162207,7 +162228,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/6159g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-6300-400g-001",
@@ -162242,7 +162263,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/5133-51887",
+    "url": "https://patek-res.cloudinary.com/media/5133/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/6300-400g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -162252,7 +162273,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/6300-400g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-6300-401g-001",
@@ -162287,7 +162308,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/5146-51887",
+    "url": "https://patek-res.cloudinary.com/media/5146/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/6300-401g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -162297,7 +162318,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/6300-401g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-6300-403g-001",
@@ -162332,7 +162353,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/5954-51887",
+    "url": "https://patek-res.cloudinary.com/media/5954/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/6300-403g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -162342,7 +162363,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/6300-403g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-6301p-001",
@@ -162366,7 +162387,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202069-51887",
+    "url": "https://patek-res.cloudinary.com/media/202069/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/6301p-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -162376,7 +162397,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/6301p-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-7040-250g-001",
@@ -162398,7 +162419,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202051-51887",
+    "url": "https://patek-res.cloudinary.com/media/202051/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/7040-250g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -162408,7 +162429,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/7040-250g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-7047g-001",
@@ -162430,7 +162451,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/430994-51887",
+    "url": "https://patek-res.cloudinary.com/media/430994/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/7047g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -162440,7 +162461,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/7047g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-7140g-001",
@@ -162464,7 +162485,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/201935-51887",
+    "url": "https://patek-res.cloudinary.com/media/201935/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/7140g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -162474,7 +162495,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/7140g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-7140r-001",
@@ -162497,7 +162518,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/201926-51887",
+    "url": "https://patek-res.cloudinary.com/media/201926/51887",
     "sourceURL": "https://www.patek.com/en/collection/grand-complications/7140r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -162507,7 +162528,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/grand-complications/7140r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5610-1p-001",
@@ -162529,7 +162550,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/448569-51887",
+    "url": "https://patek-res.cloudinary.com/media/448569/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/5610-1p-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -162539,7 +162560,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/5610-1p-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5711-110p-001",
@@ -162561,7 +162582,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/367149-51887",
+    "url": "https://patek-res.cloudinary.com/media/367149/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/5711-110p-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -162571,7 +162592,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/5711-110p-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5711-111p-001",
@@ -162593,7 +162614,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/374191-51887",
+    "url": "https://patek-res.cloudinary.com/media/374191/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/5711-111p-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -162603,7 +162624,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/5711-111p-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5711-112p-001",
@@ -162625,7 +162646,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/374199-51887",
+    "url": "https://patek-res.cloudinary.com/media/374199/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/5711-112p-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -162635,7 +162656,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/5711-112p-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5711-113p-001",
@@ -162657,7 +162678,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/374205-51887",
+    "url": "https://patek-res.cloudinary.com/media/374205/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/5711-113p-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -162667,7 +162688,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/5711-113p-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5712-1r-001",
@@ -162691,7 +162712,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/4808-51887",
+    "url": "https://patek-res.cloudinary.com/media/4808/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/5712-1r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -162701,7 +162722,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/5712-1r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5723-112r-001",
@@ -162723,7 +162744,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/381935-51887",
+    "url": "https://patek-res.cloudinary.com/media/381935/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/5723-112r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -162733,7 +162754,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/5723-112r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5723-1r-001",
@@ -162754,7 +162775,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/381928-51887",
+    "url": "https://patek-res.cloudinary.com/media/381928/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/5723-1r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -162764,7 +162785,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/5723-1r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5723-1r-010",
@@ -162786,7 +162807,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/381929-51887",
+    "url": "https://patek-res.cloudinary.com/media/381929/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/5723-1r-010",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -162796,7 +162817,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/5723-1r-010",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5726-1a-014",
@@ -162821,7 +162842,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202222-51887",
+    "url": "https://patek-res.cloudinary.com/media/202222/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/5726-1a-014",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -162831,7 +162852,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/5726-1a-014",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5726a-001",
@@ -162856,7 +162877,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202217-51887",
+    "url": "https://patek-res.cloudinary.com/media/202217/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/5726a-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -162866,7 +162887,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/5726a-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5740-1g-001",
@@ -162889,7 +162910,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202201-51887",
+    "url": "https://patek-res.cloudinary.com/media/202201/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/5740-1g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -162899,7 +162920,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/5740-1g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5810-1g-001",
@@ -162921,7 +162942,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/448571-51887",
+    "url": "https://patek-res.cloudinary.com/media/448571/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/5810-1g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -162931,7 +162952,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/5810-1g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5810g-001",
@@ -162953,7 +162974,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/448572-51887",
+    "url": "https://patek-res.cloudinary.com/media/448572/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/5810g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -162963,7 +162984,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/5810g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5811-1460g-001",
@@ -162985,7 +163006,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/263288-51887",
+    "url": "https://patek-res.cloudinary.com/media/263288/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/5811-1460g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -162995,7 +163016,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/5811-1460g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5811-1g-001",
@@ -163017,7 +163038,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/4827-51887",
+    "url": "https://patek-res.cloudinary.com/media/4827/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/5811-1g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -163027,7 +163048,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/5811-1g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5980-1400g-010",
@@ -163052,7 +163073,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/393568-51887",
+    "url": "https://patek-res.cloudinary.com/media/393568/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/5980-1400g-010",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -163062,7 +163083,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/5980-1400g-010",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5980-1400r-011",
@@ -163087,7 +163108,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/384177-51887",
+    "url": "https://patek-res.cloudinary.com/media/384177/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/5980-1400r-011",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -163097,7 +163118,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/5980-1400r-011",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5980-60g-001",
@@ -163122,7 +163143,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/77250-51887",
+    "url": "https://patek-res.cloudinary.com/media/77250/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/5980-60g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -163132,7 +163153,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/5980-60g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5990-1400g-001",
@@ -163158,7 +163179,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/379191-51887",
+    "url": "https://patek-res.cloudinary.com/media/379191/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/5990-1400g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -163168,7 +163189,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/5990-1400g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5990-1421g-001",
@@ -163194,7 +163215,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/393532-51887",
+    "url": "https://patek-res.cloudinary.com/media/393532/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/5990-1421g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -163204,7 +163225,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/5990-1421g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5990-1422g-001",
@@ -163230,7 +163251,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/393536-51887",
+    "url": "https://patek-res.cloudinary.com/media/393536/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/5990-1422g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -163240,7 +163261,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/5990-1422g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5990-1423g-001",
@@ -163266,7 +163287,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/393557-51887",
+    "url": "https://patek-res.cloudinary.com/media/393557/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/5990-1423g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -163276,7 +163297,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/5990-1423g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5990-1a-011",
@@ -163302,7 +163323,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/4858-51887",
+    "url": "https://patek-res.cloudinary.com/media/4858/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/5990-1a-011",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -163312,7 +163333,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/5990-1a-011",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5990-1r-001",
@@ -163338,7 +163359,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202132-51887",
+    "url": "https://patek-res.cloudinary.com/media/202132/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/5990-1r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -163348,7 +163369,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/5990-1r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-7010-1g-013",
@@ -163368,7 +163389,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/263291-51887",
+    "url": "https://patek-res.cloudinary.com/media/263291/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/7010-1g-013",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -163378,7 +163399,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/7010-1g-013",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-7010-1r-013",
@@ -163398,7 +163419,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202068-51887",
+    "url": "https://patek-res.cloudinary.com/media/202068/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/7010-1r-013",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -163408,7 +163429,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/7010-1r-013",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-7010g-013",
@@ -163428,7 +163449,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/263292-51887",
+    "url": "https://patek-res.cloudinary.com/media/263292/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/7010g-013",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -163438,7 +163459,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/7010g-013",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-7010r-013",
@@ -163458,7 +163479,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202065-51887",
+    "url": "https://patek-res.cloudinary.com/media/202065/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/7010r-013",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -163468,7 +163489,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/7010r-013",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-7118-1200a-001",
@@ -163490,7 +163511,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202049-51887",
+    "url": "https://patek-res.cloudinary.com/media/202049/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/7118-1200a-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -163500,7 +163521,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/7118-1200a-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-7118-1200a-011",
@@ -163522,7 +163543,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202044-51887",
+    "url": "https://patek-res.cloudinary.com/media/202044/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/7118-1200a-011",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -163532,7 +163553,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/7118-1200a-011",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-7118-1200r-001",
@@ -163554,7 +163575,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202039-51887",
+    "url": "https://patek-res.cloudinary.com/media/202039/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/7118-1200r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -163564,7 +163585,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/7118-1200r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-7118-1200r-010",
@@ -163586,7 +163607,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202032-51887",
+    "url": "https://patek-res.cloudinary.com/media/202032/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/7118-1200r-010",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -163596,7 +163617,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/7118-1200r-010",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-7118-1300r-001",
@@ -163617,7 +163638,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202033-51887",
+    "url": "https://patek-res.cloudinary.com/media/202033/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/7118-1300r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -163627,7 +163648,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/7118-1300r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-7118-1450g-001",
@@ -163649,7 +163670,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202029-51887",
+    "url": "https://patek-res.cloudinary.com/media/202029/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/7118-1450g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -163659,7 +163680,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/7118-1450g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-7118-1450r-001",
@@ -163681,7 +163702,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202020-51887",
+    "url": "https://patek-res.cloudinary.com/media/202020/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/7118-1450r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -163691,7 +163712,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/7118-1450r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-7118-1451g-001",
@@ -163713,7 +163734,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202019-51887",
+    "url": "https://patek-res.cloudinary.com/media/202019/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/7118-1451g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -163723,7 +163744,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/7118-1451g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-7118-1452g-001",
@@ -163745,7 +163766,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202016-51887",
+    "url": "https://patek-res.cloudinary.com/media/202016/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/7118-1452g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -163755,7 +163776,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/7118-1452g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-7118-1453g-001",
@@ -163777,7 +163798,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202013-51887",
+    "url": "https://patek-res.cloudinary.com/media/202013/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/7118-1453g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -163787,7 +163808,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/7118-1453g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-7118-1a-001",
@@ -163809,7 +163830,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202002-51887",
+    "url": "https://patek-res.cloudinary.com/media/202002/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/7118-1a-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -163819,7 +163840,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/7118-1a-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-7118-1a-011",
@@ -163841,7 +163862,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/201990-51887",
+    "url": "https://patek-res.cloudinary.com/media/201990/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/7118-1a-011",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -163851,7 +163872,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/7118-1a-011",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-7118-1r-001",
@@ -163873,7 +163894,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/201975-51887",
+    "url": "https://patek-res.cloudinary.com/media/201975/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/7118-1r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -163883,7 +163904,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/7118-1r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-7118-1r-010",
@@ -163905,7 +163926,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/201980-51887",
+    "url": "https://patek-res.cloudinary.com/media/201980/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/7118-1r-010",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -163915,7 +163936,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/7118-1r-010",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-958g-001",
@@ -163938,7 +163959,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/448672-51887",
+    "url": "https://patek-res.cloudinary.com/media/448672/51887",
     "sourceURL": "https://www.patek.com/en/collection/nautilus/958g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -163948,7 +163969,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/nautilus/958g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-973j-001",
@@ -163966,7 +163987,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/309264-51887",
+    "url": "https://patek-res.cloudinary.com/media/309264/51887",
     "sourceURL": "https://www.patek.com/en/collection/pocket-watches/973j-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -163976,7 +163997,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/pocket-watches/973j-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-980g-010",
@@ -163995,7 +164016,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/309256-51887",
+    "url": "https://patek-res.cloudinary.com/media/309256/51887",
     "sourceURL": "https://www.patek.com/en/collection/pocket-watches/980g-010",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -164005,7 +164026,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/pocket-watches/980g-010",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-980j-011",
@@ -164023,7 +164044,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/309253-51887",
+    "url": "https://patek-res.cloudinary.com/media/309253/51887",
     "sourceURL": "https://www.patek.com/en/collection/pocket-watches/980j-011",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -164033,7 +164054,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/pocket-watches/980j-011",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-980r-001",
@@ -164051,7 +164072,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/309259-51887",
+    "url": "https://patek-res.cloudinary.com/media/309259/51887",
     "sourceURL": "https://www.patek.com/en/collection/pocket-watches/980r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -164061,7 +164082,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/pocket-watches/980r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-983j-001",
@@ -164080,7 +164101,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/309262-51887",
+    "url": "https://patek-res.cloudinary.com/media/309262/51887",
     "sourceURL": "https://www.patek.com/en/collection/pocket-watches/983j-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -164090,7 +164111,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/pocket-watches/983j-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-10045m-001",
@@ -164640,7 +164661,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/427600-51887",
+    "url": "https://patek-res.cloudinary.com/media/427600/51887",
     "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5077-100r-068",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -164650,7 +164671,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5077-100r-068",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5077-210r-001",
@@ -164671,7 +164692,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/427589-51887",
+    "url": "https://patek-res.cloudinary.com/media/427589/51887",
     "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5077-210r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -164681,7 +164702,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5077-210r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5077-211r-001",
@@ -164701,7 +164722,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/427599-51887",
+    "url": "https://patek-res.cloudinary.com/media/427599/51887",
     "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5077-211r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -164711,7 +164732,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5077-211r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5077-213r-001",
@@ -164731,7 +164752,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/427602-51887",
+    "url": "https://patek-res.cloudinary.com/media/427602/51887",
     "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5077-213r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -164741,7 +164762,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5077-213r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5077-356r-001",
@@ -164762,7 +164783,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/427590-51887",
+    "url": "https://patek-res.cloudinary.com/media/427590/51887",
     "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5077-356r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -164772,7 +164793,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5077-356r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5077-357g-001",
@@ -164792,7 +164813,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/427601-51887",
+    "url": "https://patek-res.cloudinary.com/media/427601/51887",
     "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5077-357g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -164802,7 +164823,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5077-357g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5177g-056",
@@ -164823,7 +164844,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/427587-51887",
+    "url": "https://patek-res.cloudinary.com/media/427587/51887",
     "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5177g-056",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -164833,7 +164854,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5177g-056",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5177g-057",
@@ -164854,7 +164875,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/427595-51887",
+    "url": "https://patek-res.cloudinary.com/media/427595/51887",
     "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5177g-057",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -164864,7 +164885,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5177g-057",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5177j-001",
@@ -164885,7 +164906,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/427603-51887",
+    "url": "https://patek-res.cloudinary.com/media/427603/51887",
     "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5177j-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -164895,7 +164916,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5177j-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5177r-001",
@@ -164916,7 +164937,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/427597-51887",
+    "url": "https://patek-res.cloudinary.com/media/427597/51887",
     "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5177r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -164926,7 +164947,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5177r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5177r-012",
@@ -164947,7 +164968,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/427588-51887",
+    "url": "https://patek-res.cloudinary.com/media/427588/51887",
     "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5177r-012",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -164957,7 +164978,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5177r-012",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5278-50r-010",
@@ -164977,7 +164998,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/427612-51887",
+    "url": "https://patek-res.cloudinary.com/media/427612/51887",
     "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5278-50r-010",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -164987,7 +165008,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5278-50r-010",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5278-50r-011",
@@ -165007,7 +165028,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/427610-51887",
+    "url": "https://patek-res.cloudinary.com/media/427610/51887",
     "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5278-50r-011",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -165017,7 +165038,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5278-50r-011",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5531g-010",
@@ -165040,7 +165061,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/427596-51887",
+    "url": "https://patek-res.cloudinary.com/media/427596/51887",
     "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5531g-010",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -165050,7 +165071,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5531g-010",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5738-50g-041",
@@ -165068,7 +165089,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/427594-51887",
+    "url": "https://patek-res.cloudinary.com/media/427594/51887",
     "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5738-50g-041",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -165078,7 +165099,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5738-50g-041",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5738-50g-042",
@@ -165096,7 +165117,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/427598-51887",
+    "url": "https://patek-res.cloudinary.com/media/427598/51887",
     "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5738-50g-042",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -165106,7 +165127,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5738-50g-042",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5738-50g-043",
@@ -165124,7 +165145,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/427591-51887",
+    "url": "https://patek-res.cloudinary.com/media/427591/51887",
     "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5738-50g-043",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -165134,7 +165155,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5738-50g-043",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5738-50g-044",
@@ -165152,7 +165173,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/427609-51887",
+    "url": "https://patek-res.cloudinary.com/media/427609/51887",
     "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5738-50g-044",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -165162,7 +165183,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5738-50g-044",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5738-50g-045",
@@ -165180,7 +165201,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/427607-51887",
+    "url": "https://patek-res.cloudinary.com/media/427607/51887",
     "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5738-50g-045",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -165190,7 +165211,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5738-50g-045",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5738-50g-047",
@@ -165208,7 +165229,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/427615-51887",
+    "url": "https://patek-res.cloudinary.com/media/427615/51887",
     "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5738-50g-047",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -165218,7 +165239,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5738-50g-047",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5738-50g-048",
@@ -165236,7 +165257,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/427592-51887",
+    "url": "https://patek-res.cloudinary.com/media/427592/51887",
     "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5738-50g-048",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -165246,7 +165267,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5738-50g-048",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5738-50g-049",
@@ -165264,7 +165285,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/427617-51887",
+    "url": "https://patek-res.cloudinary.com/media/427617/51887",
     "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5738-50g-049",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -165274,7 +165295,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5738-50g-049",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5738-50j-010",
@@ -165292,7 +165313,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/427614-51887",
+    "url": "https://patek-res.cloudinary.com/media/427614/51887",
     "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5738-50j-010",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -165302,7 +165323,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5738-50j-010",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5738-50j-012",
@@ -165320,7 +165341,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/427616-51887",
+    "url": "https://patek-res.cloudinary.com/media/427616/51887",
     "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5738-50j-012",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -165330,7 +165351,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5738-50j-012",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5738-50j-014",
@@ -165348,7 +165369,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/427605-51887",
+    "url": "https://patek-res.cloudinary.com/media/427605/51887",
     "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5738-50j-014",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -165358,7 +165379,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5738-50j-014",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5738-50j-015",
@@ -165376,7 +165397,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/427608-51887",
+    "url": "https://patek-res.cloudinary.com/media/427608/51887",
     "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5738-50j-015",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -165386,7 +165407,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5738-50j-015",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5738-50j-016",
@@ -165404,7 +165425,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/427613-51887",
+    "url": "https://patek-res.cloudinary.com/media/427613/51887",
     "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5738-50j-016",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -165414,7 +165435,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5738-50j-016",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5738-50r-010",
@@ -165432,7 +165453,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/427618-51887",
+    "url": "https://patek-res.cloudinary.com/media/427618/51887",
     "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5738-50r-010",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -165442,7 +165463,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5738-50r-010",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5738-50r-021",
@@ -165460,7 +165481,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/427606-51887",
+    "url": "https://patek-res.cloudinary.com/media/427606/51887",
     "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5738-50r-021",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -165470,7 +165491,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5738-50r-021",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5738-50r-022",
@@ -165488,7 +165509,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/427611-51887",
+    "url": "https://patek-res.cloudinary.com/media/427611/51887",
     "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5738-50r-022",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -165498,7 +165519,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5738-50r-022",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5738-50r-023",
@@ -165516,7 +165537,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/427604-51887",
+    "url": "https://patek-res.cloudinary.com/media/427604/51887",
     "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5738-50r-023",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -165526,7 +165547,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/5738-50r-023",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-992-173j-001",
@@ -165544,7 +165565,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/426551-51887",
+    "url": "https://patek-res.cloudinary.com/media/426551/51887",
     "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/992-173j-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -165554,7 +165575,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/992-173j-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-992-190g-001",
@@ -165572,7 +165593,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/426555-51887",
+    "url": "https://patek-res.cloudinary.com/media/426555/51887",
     "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/992-190g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -165582,7 +165603,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/992-190g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-992-197g-001",
@@ -165600,7 +165621,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/426558-51887",
+    "url": "https://patek-res.cloudinary.com/media/426558/51887",
     "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/992-197g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -165610,7 +165631,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/992-197g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-992-198j-001",
@@ -165628,7 +165649,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/404361-51887",
+    "url": "https://patek-res.cloudinary.com/media/404361/51887",
     "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/992-198j-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -165638,7 +165659,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/992-198j-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-995-141g-001",
@@ -165656,7 +165677,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/426560-51887",
+    "url": "https://patek-res.cloudinary.com/media/426560/51887",
     "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/995-141g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -165666,7 +165687,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/995-141g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-995-146j-001",
@@ -165684,7 +165705,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/426568-51887",
+    "url": "https://patek-res.cloudinary.com/media/426568/51887",
     "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/995-146j-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -165694,7 +165715,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/995-146j-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-995-150g-001",
@@ -165712,7 +165733,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/426572-51887",
+    "url": "https://patek-res.cloudinary.com/media/426572/51887",
     "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/995-150g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -165722,7 +165743,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/995-150g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-995-152j-001",
@@ -165740,7 +165761,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/426573-51887",
+    "url": "https://patek-res.cloudinary.com/media/426573/51887",
     "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/995-152j-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -165750,7 +165771,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/995-152j-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-995-153j-001",
@@ -165768,7 +165789,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/426576-51887",
+    "url": "https://patek-res.cloudinary.com/media/426576/51887",
     "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/995-153j-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -165778,7 +165799,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/995-153j-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-999-100g-001",
@@ -165798,7 +165819,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/426583-51887",
+    "url": "https://patek-res.cloudinary.com/media/426583/51884",
     "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/999-100g-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -165808,7 +165829,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/999-100g-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-4910-1200a-001",
@@ -165824,7 +165845,7 @@
   "waterResistanceMeters": 30,
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202529-51887",
+    "url": "https://patek-res.cloudinary.com/media/202529/51887",
     "sourceURL": "https://www.patek.com/en/collection/twenty4/4910-1200a-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -165834,7 +165855,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/twenty4/4910-1200a-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-4910-1200a-010",
@@ -165850,7 +165871,7 @@
   "waterResistanceMeters": 30,
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202531-51887",
+    "url": "https://patek-res.cloudinary.com/media/202531/51887",
     "sourceURL": "https://www.patek.com/en/collection/twenty4/4910-1200a-010",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -165860,7 +165881,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/twenty4/4910-1200a-010",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-4910-1200a-011",
@@ -165876,7 +165897,7 @@
   "waterResistanceMeters": 30,
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202523-51887",
+    "url": "https://patek-res.cloudinary.com/media/202523/51887",
     "sourceURL": "https://www.patek.com/en/collection/twenty4/4910-1200a-011",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -165886,7 +165907,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/twenty4/4910-1200a-011",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-4910-1201r-010",
@@ -165902,7 +165923,7 @@
   "waterResistanceMeters": 30,
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/202522-51887",
+    "url": "https://patek-res.cloudinary.com/media/202522/51887",
     "sourceURL": "https://www.patek.com/en/collection/twenty4/4910-1201r-010",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -165912,7 +165933,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/twenty4/4910-1201r-010",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-7300-1200a-001",
@@ -165935,7 +165956,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/201919-51887",
+    "url": "https://patek-res.cloudinary.com/media/201919/51887",
     "sourceURL": "https://www.patek.com/en/collection/twenty4/7300-1200a-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -165945,7 +165966,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/twenty4/7300-1200a-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-7300-1200a-010",
@@ -165968,7 +165989,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/201921-51887",
+    "url": "https://patek-res.cloudinary.com/media/201921/51887",
     "sourceURL": "https://www.patek.com/en/collection/twenty4/7300-1200a-010",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -165978,7 +165999,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/twenty4/7300-1200a-010",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-7300-1200a-011",
@@ -166001,7 +166022,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/201916-51887",
+    "url": "https://patek-res.cloudinary.com/media/201916/51887",
     "sourceURL": "https://www.patek.com/en/collection/twenty4/7300-1200a-011",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -166011,7 +166032,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/twenty4/7300-1200a-011",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-7300-1200r-001",
@@ -166034,7 +166055,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/201907-51887",
+    "url": "https://patek-res.cloudinary.com/media/201907/51887",
     "sourceURL": "https://www.patek.com/en/collection/twenty4/7300-1200r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -166044,7 +166065,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/twenty4/7300-1200r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-7300-1200r-010",
@@ -166067,7 +166088,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/201893-51887",
+    "url": "https://patek-res.cloudinary.com/media/201893/51887",
     "sourceURL": "https://www.patek.com/en/collection/twenty4/7300-1200r-010",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -166077,7 +166098,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/twenty4/7300-1200r-010",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-7340-1r-001",
@@ -166101,7 +166122,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/263296-51887",
+    "url": "https://patek-res.cloudinary.com/media/263296/51887",
     "sourceURL": "https://www.patek.com/en/collection/twenty4/7340-1r-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -166111,7 +166132,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/twenty4/7340-1r-001",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-7340-1r-010",
@@ -166135,7 +166156,7 @@
   ],
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/dfsmedia/0906caea301d42b3b8bd23bd656d1711/263295-51887",
+    "url": "https://patek-res.cloudinary.com/media/263295/51887",
     "sourceURL": "https://www.patek.com/en/collection/twenty4/7340-1r-010",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -166145,7 +166166,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/twenty4/7340-1r-010",
-  "lastVerifiedAt": "2026-09-03"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "tudor-91350-dial-0001",
@@ -221124,7 +221145,7 @@
   "movementType": "Manual winding",
   "images": [
    {
-    "url": "https://patek-res.cloudinary.com/media/453270/51887",
+    "url": "https://patek-res.cloudinary.com/media/453270/51884",
     "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/25028m-001",
     "sourceName": "Patek Philippe",
     "type": "front"
@@ -221134,7 +221155,7 @@
   "origin": "crawl",
   "sourceName": "Patek Philippe",
   "sourceURL": "https://www.patek.com/en/collection/rare-handcrafts/25028m-001",
-  "lastVerifiedAt": "2026-11-17"
+  "lastVerifiedAt": "2026-12-27"
  },
  {
   "id": "patek-philippe-5077-100g-080",
