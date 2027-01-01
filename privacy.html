@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rotorfolio — Privacy Policy</title>
-<meta name="description" content="Rotorfolio collects nothing. Your collection lives on your device and in your own iCloud, never on a server of ours.">
+<meta name="description" content="Your collection lives on your device and in your own iCloud, never on a server of ours.">
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -19,12 +19,12 @@
 </header>
 
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated: 31 December 2026</p>
+<p class="updated">Last updated: 1 January 2027</p>
 <p class="lede">Rotorfolio is an app for keeping a private record of a watch collection. It was built so that this policy could be short.</p>
 
 <h2>The short version</h2>
 <section class="card">
-<p>Rotorfolio collects nothing. There is no account, no analytics, no advertising, no tracking, and no server of ours holding a copy of anything you enter. Your collection lives on your device and, unless you switch sync off, in your own private iCloud, where only you can read it.</p>
+<p>Your collection never reaches us. There is no account, no advertising and no tracking. Your collection lives on your device and, unless you switch sync off, in your own private iCloud, where only you can read it. From version 2.1.0 we receive two things, and both are your choice: a small usage message if you agree to it, and feedback if you send it. We also count how often the app downloads its catalogue.</p>
 </section>
 
 <h2>What the app stores, and where</h2>
@@ -39,7 +39,7 @@
 <section class="card">
 <p>So that a lost or replaced phone does not take the collection with it, Rotorfolio keeps a copy in your own iCloud account, in the app’s private iCloud database. It is on by default when the device is signed in to iCloud, and you can switch it off in Settings → Sync and backup; it stops at the next launch, and what is already on the phone stays there.</p>
 <p>The private database belongs to your Apple Account. Apple stores it under its own terms; the developer has no access to it, cannot read it, and receives nothing from it. Synced records include everything listed above, photographs included, so the collection appears on your other devices signed in to the same account. It is never shared with anyone else.</p>
-<p>If the device is not signed in to iCloud, or sync is off, nothing leaves the device.</p>
+<p>If the device is not signed in to iCloud, or sync is off, your collection does not leave the device.</p>
 <p>The wrist photograph for trying a watch on is never synced. See below.</p>
 </section>
 
@@ -67,9 +67,9 @@
 
 <h2>Network requests</h2>
 <section class="card">
-<p>Apart from iCloud sync, described above, nothing you enter is sent anywhere. The app does make a few requests for public data, each of them either started by you or a plain download of a public file. None carries an identifier, an account, or any device information beyond what any HTTPS request necessarily carries, and the developer receives no record of any of them.</p>
+<p>Apart from iCloud sync, described above, and feedback you choose to send, described below, nothing you enter is sent anywhere. The app does make a few requests for public data, each of them either started by you or a plain download of a public file. None carries an identifier, an account, or any device information beyond what any HTTPS request necessarily carries, and apart from the count of catalogue downloads below, the developer receives no record of any of them.</p>
 <h3>Catalogue update</h3>
-<p>Once a day, if the device is online, the app downloads the current reference catalogue — a public file on this website — so that references added since your version shipped can be found. The request asks for the file and nothing else.</p>
+<p>Once a day, when you use the app online, it downloads the current reference catalogue, so that references added since your version shipped can be found. The request asks for the file and nothing else. From version 2.1.0 it comes from our own server, which adds one to that day’s number of downloads for your app version. That tells us roughly how many devices use Rotorfolio. Nothing about you or your device is kept. If our server does not answer, the file comes from GitHub, as in earlier versions.</p>
 <h3>Reference lookup</h3>
 <p>From version 1.8.0 the app no longer does this: references are looked up in the catalogue on your device. In earlier versions, when you look up a reference that is not in the catalogue, that reference — and nothing else — is sent to <a href="https://thewatchinfo.com">The Watch Info</a> to retrieve specification data. Their handling of that request is governed by their own policy.</p>
 <h3>Manufacturer pages and images</h3>
@@ -83,26 +83,44 @@
 <p>Every other part of the app works with the device offline.</p>
 </section>
 
-<h2>When you share</h2>
+<h2>Sharing usage</h2>
+<section class="card">
+<p>From version 2.1.0 the app asks once whether you want to share usage. It is off unless you say yes, and you can change your answer at any time in Settings → Usage. Switching it off stops it at once and deletes what was waiting on your phone.</p>
+<p>If you agree, the app sends one message for each day you used it. It contains: the date, the app version, the iOS version, roughly how many watches you own (0, 1–5, 6–10, 11–20, or 21 and more), whether it was your first day that week and that month, roughly how long you have been sharing, and which of 14 features you used, such as Try on or the Journal. You can read the last message in Settings.</p>
+<p>It never contains your watches, prices, serial numbers, boutiques, notes or photos, nor your phone model, language or country. It carries no name and no ID. Our server adds it to that day’s totals and does not keep the message. Because the totals cannot be traced back to you, we cannot look up or delete your part of them.</p>
+</section>
+
+<h2>Feedback</h2>
+<section class="card">
+<p>From version 2.1.0 you can send feedback from inside the app. We receive the topic, your text and, unless you leave them out, technical details shown to you before sending: app and iOS version, phone model, language, how many watches you have, whether iCloud sync and Apple Intelligence are on, and which publishers did not answer. We do not ask for your name or address, so please leave them out of the text. Feedback is emailed to us and stored on our server for up to 24 months, then deleted there. If you write by email instead, we receive your email address as with any email.</p>
+</section>
+
+<h2>Who processes it</h2>
+<section class="card">
+<p>Our server runs at Cloudflare, Inc., which processes this data for us. The database is kept in the European Union. Like any server, Cloudflare sees your IP address when the app connects. We use it only to stop floods of messages and do not store it.</p>
+</section>
+
+<h2>When you share a card</h2>
 <section class="card">
 <p>A share card, for one watch or for the whole collection, is an image made on the device. It goes only where you send it through the iOS share sheet, and it never shows what you paid or a serial number.</p>
 </section>
 
 <h2>What the developer receives</h2>
 <section class="card">
-<p>Nothing, unless you write. There is no analytics SDK, no crash reporting service, no advertising framework, and no third-party code that transmits anything. The developer has no way of knowing what is in your collection, or that you use the app at all.</p>
-<p>The one exception is a message you choose to send from the app’s feedback menu. It goes by ordinary email to the address below, from your own mail account, and its last lines list the app version, the iOS version, the phone model, the language, how many watches you have, and whether iCloud sync and Apple Intelligence are switched on. You can read those lines and delete any of them before sending. Nothing about the watches themselves is included.</p>
+<p>The usage message if you agreed, the feedback you send, and the number of catalogue downloads, all described above. There is no advertising framework, no crash reporting service and no third-party code that transmits anything.</p>
+<p>Up to version 2.0.2 the app sends no usage message, and feedback goes by ordinary email from your own mail account. Its last lines list the same technical details, which you can read and delete before sending.</p>
 <p>Apple provides the developer with aggregate, anonymous App Store statistics — download counts and similar — which are produced by Apple and contain no information about you.</p>
 </section>
 
 <h2>Children</h2>
 <section class="card">
-<p>The app is rated 4+ and is suitable for all ages. It collects no personal data from anyone, children included.</p>
+<p>The app is rated 4+ and is suitable for all ages. It does not ask for personal data from anyone, children included.</p>
 </section>
 
 <h2>Your rights</h2>
 <section class="card">
-<p>Under the Swiss Federal Act on Data Protection and the GDPR you have rights of access, correction, deletion and portability over personal data a controller holds about you. The developer holds none, so there is nothing to request.</p>
+<p>Under the Swiss Federal Act on Data Protection and the GDPR you have rights of access, correction, deletion and portability over personal data a controller holds about you.</p>
+<p>Usage sharing and feedback rest on your consent, which you can withdraw at any time in Settings or by not writing. The usage totals contain nothing that points to you. If you would like feedback you sent to be deleted, write to us with its text and the day you sent it, so we can find it.</p>
 <p>The data on your device is under your control: edit or delete any of it in the app, export it from Settings, and remove it from the device by deleting the app. To remove the iCloud copy too, delete the app’s data in iCloud settings on your iPhone (Settings → your name → iCloud → Manage Storage → Rotorfolio).</p>
 </section>
 
